@@ -7,7 +7,7 @@ export interface SiteContent {
 }
 
 export const siteContent: SiteContent = {
-  "generatedAt": "2026-12-01T13:17:01.529Z",
+  "generatedAt": "2026-12-02T19:23:09.627Z",
   "articles": [
     {
       "title": "感谢 mygo，也感谢 mygo！！！",
@@ -45,7 +45,7 @@ export const siteContent: SiteContent = {
       "title": "mojian",
       "href": "https://github.com/ox0pine/mojian",
       "description": "A quiet text editor for plain files: native tabs, split panes, terminals, Git and SSH projects. Built with MyGo for macOS, Linux and Windows.",
-      "updatedAt": "2026-11-29"
+      "updatedAt": "2026-12-02"
     },
     {
       "title": "RepoPilot",
