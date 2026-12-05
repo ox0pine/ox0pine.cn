@@ -7,7 +7,7 @@ export interface SiteContent {
 }
 
 export const siteContent: SiteContent = {
-  "generatedAt": "2026-12-04T12:13:29.848Z",
+  "generatedAt": "2026-12-05T05:24:52.251Z",
   "articles": [
     {
       "title": "感谢 mygo，也感谢 mygo！！！",
