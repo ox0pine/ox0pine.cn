@@ -1,5 +1,7 @@
 import { profile } from '../../config/profile';
+import { resumeConfig } from '../../config/resume';
 import type { SiteData } from '@/types/site';
+import { buildResumeMarkdown } from '@/utils/resumeMarkdown';
 
 export type VfsPath = '~' | '~/repos' | '~/blog';
 
@@ -62,6 +64,14 @@ export function listDirectory(path: VfsPath, data: SiteData): VfsEntry[] {
         size: '1.2K',
         date: syncDate,
         description: 'Terminal homepage overview & shortcuts',
+      },
+      {
+        name: 'resume.md',
+        type: 'file',
+        permissions: '-rw-r--r--',
+        size: '2.8K',
+        date: syncDate,
+        description: 'AI Application / Full-Stack Engineer resume (printable PDF)',
       },
       {
         name: 'profile.ts',
@@ -136,6 +146,10 @@ export function readVirtualFile(path: string, data: SiteData): string | null {
     ].join('\n');
   }
 
+  if (lower === '~/resume.md' || lower === 'resume.md' || lower === 'resume') {
+    return buildResumeMarkdown(resumeConfig, data);
+  }
+
   if (lower === '~/profile.ts' || lower === 'profile.ts') {
     return [
       `export const profile = {`,
@@ -190,6 +204,7 @@ export function readVirtualFile(path: string, data: SiteData): string | null {
 export function buildTreeLines(data: SiteData): string[] {
   const lines: string[] = ['~'];
   lines.push('├── README.md');
+  lines.push('├── resume.md');
   lines.push('├── profile.ts');
   lines.push('├── stats.json');
   lines.push('├── .zshrc');
@@ -205,6 +220,6 @@ export function buildTreeLines(data: SiteData): string[] {
     lines.push(`    ${branch} ${article.date}  ${article.title}`);
   });
   lines.push('');
-  lines.push(`2 directories, ${4 + data.repos.length + data.articles.length} entries`);
+  lines.push(`2 directories, ${5 + data.repos.length + data.articles.length} entries`);
   return lines;
 }

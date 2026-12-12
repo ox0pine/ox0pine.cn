@@ -17,6 +17,7 @@ export type RepoSortMode = 'pushed' | 'stars' | 'name';
 
 export type TerminalOutputNode =
   | { kind: 'whoami' }
+  | { kind: 'resume' }
   | { kind: 'calendar'; initialView?: CalendarViewMode }
   | { kind: 'gitlog'; limit?: number }
   | { kind: 'repos'; initialSort?: RepoSortMode; initialLang?: string | null }
@@ -53,6 +54,7 @@ export interface ExecutionResult {
   clear?: boolean;
   reset?: boolean;
   openUrl?: string;
+  print?: boolean;
 }
 
 let entryCounter = 0;
@@ -94,6 +96,22 @@ function executeSingle(rawCmd: string, ctx: ExecutionContext): ExecutionResult {
 
   if (name === 'whoami' || name === 'neofetch' || name === 'fastfetch' || name === 'about') {
     return { entries: [makeEntry({ kind: 'whoami' })], nextCwd: ctx.cwd };
+  }
+
+  if (name === 'resume' || name === 'cv') {
+    if (flags.md || flags.raw || flags.markdown) {
+      const md = readVirtualFile('~/resume.md', ctx.data) || '';
+      return {
+        entries: [makeEntry({ kind: 'cat', filename: 'resume.md', content: md })],
+        nextCwd: ctx.cwd,
+      };
+    }
+    const shouldPrint = Boolean(flags.print || flags.pdf || args.includes('print'));
+    return {
+      entries: [makeEntry({ kind: 'resume' })],
+      nextCwd: ctx.cwd,
+      print: shouldPrint,
+    };
   }
 
   if (name === 'gh' || name === 'calendar' || name === 'contrib' || name === 'contributions') {
@@ -504,6 +522,7 @@ export function executeCommandLine(input: string, ctx: ExecutionContext): Execut
   let clear = false;
   let reset = false;
   let openUrl: string | undefined;
+  let print = false;
   const collected: SessionEntry[] = [];
 
   for (const segment of segments) {
@@ -528,6 +547,9 @@ export function executeCommandLine(input: string, ctx: ExecutionContext): Execut
     if (res.openUrl) {
       openUrl = res.openUrl;
     }
+    if (res.print) {
+      print = true;
+    }
     collected.push(...res.entries);
   }
 
@@ -538,5 +560,6 @@ export function executeCommandLine(input: string, ctx: ExecutionContext): Execut
     clear,
     reset,
     openUrl,
+    print,
   };
 }

@@ -5,6 +5,8 @@ export const PRIMARY_COMMANDS = [
   'help',
   'whoami',
   'neofetch',
+  'resume',
+  'cv',
   'gh',
   'calendar',
   'git log',
@@ -26,7 +28,7 @@ export const PRIMARY_COMMANDS = [
   'reset',
 ] as const;
 
-const FILES = ['README.md', 'profile.ts', 'stats.json', '.zshrc'];
+const FILES = ['README.md', 'resume.md', 'profile.ts', 'stats.json', '.zshrc'];
 const DIRS = ['~', '~/repos', '~/blog', 'repos', 'blog'];
 const OPEN_TARGETS = ['github', 'blog', 'x', 'twitter'];
 
@@ -73,6 +75,8 @@ export function getAutocomplete(input: string, data: SiteData): CompletionResult
     pool = [...OPEN_TARGETS, ...data.repos.map((r) => r.name)];
   } else if (cmd === 'gh' || cmd === 'calendar') {
     pool = ['--monthly', '--grid', '--stats'];
+  } else if (cmd === 'resume' || cmd === 'cv') {
+    pool = ['--print', '--md'];
   } else if (cmd === 'repos' || cmd === 'projects') {
     pool = ['--sort=stars', '--sort=updated', '--sort=name', ...data.languages.map((l) => `--lang=${l.name}`)];
   } else {

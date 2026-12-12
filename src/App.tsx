@@ -10,6 +10,7 @@ import { PromptLine } from '@/components/PromptLine';
 import { ShellOutputRenderer } from '@/components/ShellOutputRenderer';
 import { ShellPrompt } from '@/components/ShellPrompt';
 import { CommandPalette } from '@/components/CommandPalette';
+import { ResumeBlock } from '@/components/ResumeBlock';
 
 function createInitialSession(): SessionEntry[] {
   return [
@@ -145,6 +146,9 @@ export const App: React.FC = () => {
       if (result.openUrl) {
         window.open(result.openUrl, '_blank', 'noopener,noreferrer');
       }
+      if (result.print) {
+        window.setTimeout(() => window.print(), 80);
+      }
 
       if (result.reset) {
         setActiveLanguage(null);
@@ -191,14 +195,16 @@ export const App: React.FC = () => {
   );
 
   return (
-    <div className="page-shell">
-      <main className="terminal-window" aria-label={`${profile.siteName} Terminal Homepage`}>
+    <>
+      <div className="page-shell">
+        <main className="terminal-window" aria-label={`${profile.siteName} Terminal Homepage`}>
         <TerminalChrome
           cwd={cwd}
           themeMeta={themeMeta}
           syncedAt={siteData.generatedAt}
           onCycleTheme={(origin) => cycleTheme(origin)}
           onOpenPalette={() => setPaletteOpen(true)}
+          onOpenResume={() => handleExecute('resume')}
         />
 
         <div className="terminal-body">
@@ -259,7 +265,11 @@ export const App: React.FC = () => {
         onRunCommand={handleExecute}
         onSelectTheme={(next) => handleSelectTheme(next)}
       />
-    </div>
+      </div>
+
+      {/* Dedicated A4 Print-Only Resume Sheet */}
+      <ResumeBlock data={siteData} printSheet />
+    </>
   );
 };
 

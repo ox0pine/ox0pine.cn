@@ -25,6 +25,8 @@ npm run dev
 | --- | --- |
 | `help` | 查看命令速查表（支持点击执行） |
 | `whoami` / `neofetch` | 输出个人名片与系统概览 |
+| `resume` / `resume --print` | 展示个人简历，支持一键导出 A4 排版 PDF / 复制与下载 Markdown |
+| `cat resume.md` | 输出纯文本 Markdown 简历（配置文件位于 `config/resume.ts`） |
 | `gh` / `gh --monthly` | 展示 52 周 GitHub Commit 热力图或月度柱状图 |
 | `git log [-n 5]` | 查看近期 Commit 记录 |
 | `repos [--sort=stars] [--lang=Go]` | 展示与筛选公开仓库 |

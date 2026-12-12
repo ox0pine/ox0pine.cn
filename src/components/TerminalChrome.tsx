@@ -9,6 +9,7 @@ interface TerminalChromeProps {
   syncedAt: string;
   onCycleTheme: (origin: { x: number; y: number }) => void;
   onOpenPalette: () => void;
+  onOpenResume: () => void;
 }
 
 function formatClock(date: Date): string {
@@ -23,6 +24,7 @@ export const TerminalChrome: React.FC<TerminalChromeProps> = ({
   syncedAt,
   onCycleTheme,
   onOpenPalette,
+  onOpenResume,
 }) => {
   const [clock, setClock] = useState(() => formatClock(new Date()));
 
@@ -65,6 +67,15 @@ export const TerminalChrome: React.FC<TerminalChromeProps> = ({
       </div>
 
       <div className="chrome-right">
+        <button
+          type="button"
+          className="chrome-btn"
+          onClick={onOpenResume}
+          title="查看个人简历（支持一键打印 A4 PDF）"
+        >
+          <span>resume</span>
+        </button>
+
         <button
           type="button"
           className="chrome-btn"

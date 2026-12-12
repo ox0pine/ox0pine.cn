@@ -51,6 +51,30 @@ export const CommandPalette: React.FC<CommandPaletteProps> = ({
   const items = useMemo<PaletteItem[]>(() => {
     const list: PaletteItem[] = [
       {
+        id: 'cmd-resume',
+        title: 'resume / cv',
+        subtitle: '查看 AI 应用 / 全栈工程师简历（含 A4 PDF 打印与 Markdown 导出）',
+        tag: 'resume',
+        keywords: 'resume cv 简历 pdf print export',
+        action: () => onRunCommand('resume'),
+      },
+      {
+        id: 'cmd-resume-print',
+        title: 'resume --print',
+        subtitle: '直接打开 A4 简历打印 / 导出 PDF 对话框',
+        tag: 'pdf',
+        keywords: 'resume print pdf export 简历 打印 导出',
+        action: () => onRunCommand('resume --print'),
+      },
+      {
+        id: 'cmd-resume-md',
+        title: 'cat resume.md',
+        subtitle: '在终端中查看纯文本 Markdown 简历',
+        tag: 'file',
+        keywords: 'cat resume.md markdown 简历',
+        action: () => onRunCommand('cat resume.md'),
+      },
+      {
         id: 'cmd-whoami',
         title: 'whoami / neofetch',
         subtitle: '查看个人名片、社交链接与站点概览',

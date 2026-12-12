@@ -15,14 +15,14 @@ interface ShellPromptProps {
 }
 
 const QUICK_COMMANDS = [
+  'resume',
+  'cat resume.md',
   'help',
-  'whoami',
   'gh --monthly',
   'git log',
   'repos --sort=stars',
   'tree',
   'theme',
-  'cat stats.json',
   'reset',
 ];
 
