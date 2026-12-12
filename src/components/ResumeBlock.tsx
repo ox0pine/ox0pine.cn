@@ -93,40 +93,37 @@ const ResumeDocument: React.FC<{ data: SiteData }> = ({ data }) => {
         </div>
       </header>
 
-      {/* Summary */}
-      {r.summary && (
-        <section className="resume-section">
-          <h2 className="resume-section-title">个人简介 · SUMMARY</h2>
-          <p className="resume-summary">{renderWithPlaceholders(r.summary)}</p>
-        </section>
-      )}
-
-      {/* Education */}
+      {/* 01 Education */}
       {r.education.length > 0 && (
         <section className="resume-section">
           <h2 className="resume-section-title">01 / 教育背景 · EDUCATION</h2>
-          <div className="resume-entries">
+          <div className="resume-edu-list">
             {r.education.map((edu, idx) => (
-              <div key={idx} className="resume-entry">
-                <div className="resume-entry-top">
-                  <div>
-                    <span className="resume-entry-title">{renderWithPlaceholders(edu.school)}</span>
-                    <span className="resume-entry-sub"> · {renderWithPlaceholders(edu.degree)}</span>
-                  </div>
-                  <span className="resume-entry-period">{renderWithPlaceholders(edu.period)}</span>
-                </div>
-                <ul className="resume-bullets">
-                  {edu.highlights.map((h, i) => (
-                    <li key={i}>{renderWithPlaceholders(h)}</li>
-                  ))}
-                </ul>
+              <div key={idx} className="resume-edu-row">
+                <span className="resume-edu-school">{edu.school}</span>
+                <span className="resume-edu-major">
+                  {edu.major}
+                  <span className="resume-edu-degree">{edu.degree}</span>
+                </span>
+                <span className="resume-entry-period">{edu.period}</span>
               </div>
             ))}
           </div>
+
+          {r.educationHighlights.length > 0 && (
+            <div className="resume-edu-highlights">
+              {r.educationHighlights.map((item) => (
+                <div key={item.label} className="resume-skill-row">
+                  <span className="resume-skill-cat">{item.label}</span>
+                  <span className="resume-skill-items">{item.content}</span>
+                </div>
+              ))}
+            </div>
+          )}
         </section>
       )}
 
-      {/* Core Projects */}
+      {/* 02 Core Projects */}
       <section className="resume-section">
         <h2 className="resume-section-title">02 / 核心工程项目 · SELECTED PROJECTS</h2>
         <div className="resume-entries">
@@ -167,10 +164,10 @@ const ResumeDocument: React.FC<{ data: SiteData }> = ({ data }) => {
         </div>
       </section>
 
-      {/* Experience */}
+      {/* Experience (only shown when populated) */}
       {r.experience.length > 0 && (
         <section className="resume-section">
-          <h2 className="resume-section-title">04 / 实习与工作经历 · EXPERIENCE</h2>
+          <h2 className="resume-section-title">实习与工作经历 · EXPERIENCE</h2>
           <div className="resume-entries">
             {r.experience.map((exp, idx) => (
               <div key={idx} className="resume-entry">
@@ -192,23 +189,10 @@ const ResumeDocument: React.FC<{ data: SiteData }> = ({ data }) => {
         </section>
       )}
 
-      {/* Skills */}
-      <section className="resume-section">
-        <h2 className="resume-section-title">03 / 技术能力 · TECHNICAL SKILLS</h2>
-        <div className="resume-skills-grid">
-          {r.skills.map((group) => (
-            <div key={group.category} className="resume-skill-row">
-              <span className="resume-skill-cat">{group.category}</span>
-              <span className="resume-skill-items">{group.items.join(' · ')}</span>
-            </div>
-          ))}
-        </div>
-      </section>
-
-      {/* Publications */}
+      {/* 03 Research & Publications */}
       {r.publications.length > 0 && (
         <section className="resume-section">
-          <h2 className="resume-section-title">04 / 研究课题与论文 · RESEARCH &amp; PUBLICATIONS</h2>
+          <h2 className="resume-section-title">03 / 研究课题与论文 · RESEARCH &amp; PUBLICATIONS</h2>
           <div className="resume-entries">
             {r.publications.map((pub, idx) => (
               <div key={idx} className="resume-entry">
@@ -240,17 +224,18 @@ const ResumeDocument: React.FC<{ data: SiteData }> = ({ data }) => {
         </section>
       )}
 
-      {/* Open Source & Writing */}
-      {r.writingAndCommunity.length > 0 && (
-        <section className="resume-section">
-          <h2 className="resume-section-title">05 / 开源与技术写作 · OPEN SOURCE &amp; WRITING</h2>
-          <ul className="resume-bullets">
-            {r.writingAndCommunity.map((item, idx) => (
-              <li key={idx}>{item}</li>
-            ))}
-          </ul>
-        </section>
-      )}
+      {/* 04 Technical Skills */}
+      <section className="resume-section">
+        <h2 className="resume-section-title">04 / 技术能力 · TECHNICAL SKILLS</h2>
+        <div className="resume-skills-grid">
+          {r.skills.map((group) => (
+            <div key={group.category} className="resume-skill-row">
+              <span className="resume-skill-cat">{group.category}</span>
+              <span className="resume-skill-items">{group.items.join(' · ')}</span>
+            </div>
+          ))}
+        </div>
+      </section>
     </div>
   );
 };
@@ -274,7 +259,6 @@ export const ResumeBlock: React.FC<ResumeBlockProps> = ({ data, printSheet = fal
       setCopied(true);
       window.setTimeout(() => setCopied(false), 1800);
     } catch {
-      // Fallback textarea copy
       const ta = document.createElement('textarea');
       ta.value = markdown;
       document.body.appendChild(ta);

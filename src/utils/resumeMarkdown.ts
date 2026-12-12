@@ -17,21 +17,15 @@ export function buildResumeMarkdown(resume: ResumeConfig, data: SiteData): strin
   lines.push(`- Site: ${resume.contact.site} | Blog: ${resume.contact.blog}`);
   lines.push('');
 
-  if (resume.summary) {
-    lines.push('## 个人简介');
-    lines.push(resume.summary);
-    lines.push('');
-  }
-
   if (resume.education.length > 0) {
     lines.push('## 教育背景');
     for (const edu of resume.education) {
-      lines.push(`### ${edu.school} — ${edu.degree} (${edu.period})`);
-      for (const h of edu.highlights) {
-        lines.push(`- ${h}`);
-      }
-      lines.push('');
+      lines.push(`- **${edu.school}** · ${edu.major} · ${edu.degree} (${edu.period})`);
     }
+    for (const item of resume.educationHighlights) {
+      lines.push(`- **${item.label}**：${item.content}`);
+    }
+    lines.push('');
   }
 
   if (resume.projects.length > 0) {
@@ -59,14 +53,6 @@ export function buildResumeMarkdown(resume: ResumeConfig, data: SiteData): strin
     }
   }
 
-  if (resume.skills.length > 0) {
-    lines.push('## 技术栈');
-    for (const group of resume.skills) {
-      lines.push(`- **${group.category}**：${group.items.join('、')}`);
-    }
-    lines.push('');
-  }
-
   if (resume.publications.length > 0) {
     lines.push('## 研究课题与论文');
     for (const pub of resume.publications) {
@@ -78,10 +64,10 @@ export function buildResumeMarkdown(resume: ResumeConfig, data: SiteData): strin
     lines.push('');
   }
 
-  if (resume.writingAndCommunity.length > 0) {
-    lines.push('## 开源活跃度与技术写作');
-    for (const item of resume.writingAndCommunity) {
-      lines.push(`- ${item}`);
+  if (resume.skills.length > 0) {
+    lines.push('## 技术能力');
+    for (const group of resume.skills) {
+      lines.push(`- **${group.category}**：${group.items.join('、')}`);
     }
     lines.push('');
   }

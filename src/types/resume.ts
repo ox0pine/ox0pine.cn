@@ -1,10 +1,13 @@
 export interface ResumeEducation {
   school: string;
+  major: string;
   degree: string;
   period: string;
-  location?: string;
-  highlights: string[];
-  isPlaceholder?: boolean;
+}
+
+export interface ResumeEducationHighlight {
+  label: string;
+  content: string;
 }
 
 export interface ResumeExperience {
@@ -56,9 +59,9 @@ export interface ResumeConfig {
   };
   summary?: string;
   education: ResumeEducation[];
+  educationHighlights: ResumeEducationHighlight[];
   experience: ResumeExperience[];
   projects: ResumeProject[];
-  skills: ResumeSkillGroup[];
   publications: ResumePublication[];
-  writingAndCommunity: string[];
+  skills: ResumeSkillGroup[];
 }

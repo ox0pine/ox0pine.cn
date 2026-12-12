@@ -20,19 +20,30 @@ export const resumeConfig: ResumeConfig = {
   education: [
     {
       school: '西安电子科技大学',
-      degree: '电子科学与技术 · 硕士（推免）',
+      major: '电子科学与技术',
+      degree: '硕士（推免）',
       period: '2025.09 – 2028.06',
-      location: '西安',
-      highlights: [
-        '核心课程：算法设计技术与方法、大模型与生成式人工智能、计算智能技术、数字信号处理。',
-        '竞赛奖项：第二十二届中国研究生数学建模竞赛国家级三等奖；第二十一届全国大学生信息安全与对抗技术竞赛国家级二等奖；第十四届全国大学生数学建模竞赛省级一等奖。',
-      ],
     },
     {
       school: '燕山大学',
-      degree: '电子科学与技术 · 学士',
+      major: '电子科学与技术',
+      degree: '学士',
       period: '2021.09 – 2025.06',
-      highlights: ['个人荣誉：河北省优秀毕业生、多次获得校级一等奖学金、优秀学生干部。'],
+    },
+  ],
+  educationHighlights: [
+    {
+      label: '核心课程',
+      content: '算法设计技术与方法、大模型与生成式人工智能、计算智能技术、数字信号处理',
+    },
+    {
+      label: '竞赛奖项',
+      content:
+        '第二十一届全国大学生信息安全与对抗技术竞赛国家级二等奖；第十四届全国大学生数学建模竞赛省级一等奖；第二十二届中国研究生数学建模竞赛国家级三等奖',
+    },
+    {
+      label: '个人荣誉',
+      content: '河北省优秀毕业生、多次获得校级一等奖学金、优秀学生干部',
     },
   ],
   experience: [],
@@ -116,9 +127,5 @@ export const resumeConfig: ResumeConfig = {
       category: '推理部署',
       items: ['vLLM', 'TensorFold', 'RoCE 双机 TP', 'DeepSeek-V4.1-Flash 等模型服务化部署'],
     },
-  ],
-  writingAndCommunity: [
-    '近一年 GitHub 累计 1,479 次提交、最长连续提交 46 天，公开仓库累计 191+ Stars。',
-    '在个人博客 blog.ox0pine.cn 持续沉淀工程实践，涵盖 OMP 15+ Agent Skills、GitHub Actions 自动化内容管线、Cloudflare Tunnel 与桌面编辑器工程复盘。',
   ],
 };

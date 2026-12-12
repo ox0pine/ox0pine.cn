@@ -1,4 +1,5 @@
 import React, { useEffect, useMemo, useRef, useState } from 'react';
+import { createPortal } from 'react-dom';
 import type {
   ContributionCalendarData,
   ContributionDay,
@@ -19,6 +20,7 @@ interface TooltipState {
   day: ContributionDay;
   x: number;
   y: number;
+  placement: 'top' | 'bottom';
 }
 
 const MONTH_SHORT = [
@@ -119,9 +121,18 @@ export const ContributionCalendar: React.FC<ContributionCalendarProps> = ({
 
   const showTooltipForElement = (day: ContributionDay, el: HTMLElement) => {
     const rect = el.getBoundingClientRect();
-    const clampedX = Math.max(96, Math.min(window.innerWidth - 96, rect.left + rect.width / 2));
-    const clampedY = Math.max(48, rect.top);
-    setTooltip({ day, x: clampedX, y: clampedY });
+    const halfWidth = 115;
+    const clampedX = Math.max(
+      halfWidth,
+      Math.min(window.innerWidth - halfWidth, rect.left + rect.width / 2)
+    );
+    const showBelow = rect.top < 54;
+    setTooltip({
+      day,
+      x: clampedX,
+      y: showBelow ? rect.bottom : rect.top,
+      placement: showBelow ? 'bottom' : 'top',
+    });
   };
 
   const focusCell = (col: number, row: number) => {
@@ -437,18 +448,22 @@ export const ContributionCalendar: React.FC<ContributionCalendarProps> = ({
         </div>
       )}
 
-      {tooltip && (
-        <div
-          className="calendar-tooltip"
-          style={{ left: `${tooltip.x}px`, top: `${tooltip.y}px` }}
-          role="tooltip"
-        >
-          <strong>
-            {tooltip.day.count} {tooltip.day.count === 1 ? 'commit' : 'commits'}
-          </strong>{' '}
-          on {formatDateReadable(tooltip.day.date)}
-        </div>
-      )}
+      {tooltip &&
+        typeof document !== 'undefined' &&
+        createPortal(
+          <div
+            className="calendar-tooltip"
+            data-placement={tooltip.placement}
+            style={{ left: `${tooltip.x}px`, top: `${tooltip.y}px` }}
+            role="tooltip"
+          >
+            <strong>
+              {tooltip.day.count} {tooltip.day.count === 1 ? 'commit' : 'commits'}
+            </strong>{' '}
+            on {formatDateReadable(tooltip.day.date)}
+          </div>,
+          document.body
+        )}
     </section>
   );
 };
