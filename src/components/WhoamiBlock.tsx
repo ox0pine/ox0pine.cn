@@ -54,10 +54,7 @@ export const WhoamiBlock: React.FC<WhoamiBlockProps> = ({ data }) => {
           </span>
         </div>
 
-        <p className="neofetch-intro">
-          {profile.intro}
-          {github.bio && github.bio !== profile.intro ? ` ·「${github.bio}」` : ''}
-        </p>
+        <p className="neofetch-intro">{profile.intro}</p>
 
         <div className="spec-table">
           <div className="spec-row">

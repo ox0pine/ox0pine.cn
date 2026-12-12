@@ -8,7 +8,7 @@ export const profile = {
   shell: 'zsh',
   description:
     '秋风飘起黄叶落的纸感终端个人主页，集中展示 GitHub Commit 日历、近期提交、公开仓库与博客文章。',
-  intro: '这里收拢了近来的代码提交、手边的工具与博客文章，像一页安静生长的纸面终端。',
+  intro: '「想做一些有意义的事情」',
   keywords: ['秋风飘起黄叶落', 'ox0pine', '终端主页', 'GitHub', 'Commit 日历', '博客', '开源项目'],
   blogUrl: 'https://blog.ox0pine.cn/',
   githubUrl: 'https://github.com/ox0pine',
