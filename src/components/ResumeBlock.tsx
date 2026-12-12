@@ -94,15 +94,17 @@ const ResumeDocument: React.FC<{ data: SiteData }> = ({ data }) => {
       </header>
 
       {/* Summary */}
-      <section className="resume-section">
-        <h2 className="resume-section-title">01 / 个人简介 · SUMMARY</h2>
-        <p className="resume-summary">{renderWithPlaceholders(r.summary)}</p>
-      </section>
+      {r.summary && (
+        <section className="resume-section">
+          <h2 className="resume-section-title">个人简介 · SUMMARY</h2>
+          <p className="resume-summary">{renderWithPlaceholders(r.summary)}</p>
+        </section>
+      )}
 
       {/* Education */}
       {r.education.length > 0 && (
         <section className="resume-section">
-          <h2 className="resume-section-title">02 / 教育背景 · EDUCATION</h2>
+          <h2 className="resume-section-title">01 / 教育背景 · EDUCATION</h2>
           <div className="resume-entries">
             {r.education.map((edu, idx) => (
               <div key={idx} className="resume-entry">
@@ -126,7 +128,7 @@ const ResumeDocument: React.FC<{ data: SiteData }> = ({ data }) => {
 
       {/* Core Projects */}
       <section className="resume-section">
-        <h2 className="resume-section-title">03 / 核心工程项目 · SELECTED PROJECTS</h2>
+        <h2 className="resume-section-title">02 / 核心工程项目 · SELECTED PROJECTS</h2>
         <div className="resume-entries">
           {r.projects.map((proj) => (
             <article key={proj.name} className="resume-entry">
@@ -192,7 +194,7 @@ const ResumeDocument: React.FC<{ data: SiteData }> = ({ data }) => {
 
       {/* Skills */}
       <section className="resume-section">
-        <h2 className="resume-section-title">04 / 技术能力 · TECHNICAL SKILLS</h2>
+        <h2 className="resume-section-title">03 / 技术能力 · TECHNICAL SKILLS</h2>
         <div className="resume-skills-grid">
           {r.skills.map((group) => (
             <div key={group.category} className="resume-skill-row">
@@ -206,7 +208,7 @@ const ResumeDocument: React.FC<{ data: SiteData }> = ({ data }) => {
       {/* Publications */}
       {r.publications.length > 0 && (
         <section className="resume-section">
-          <h2 className="resume-section-title">05 / 研究课题与论文 · RESEARCH &amp; PUBLICATIONS</h2>
+          <h2 className="resume-section-title">04 / 研究课题与论文 · RESEARCH &amp; PUBLICATIONS</h2>
           <div className="resume-entries">
             {r.publications.map((pub, idx) => (
               <div key={idx} className="resume-entry">
@@ -241,7 +243,7 @@ const ResumeDocument: React.FC<{ data: SiteData }> = ({ data }) => {
       {/* Open Source & Writing */}
       {r.writingAndCommunity.length > 0 && (
         <section className="resume-section">
-          <h2 className="resume-section-title">06 / 开源与技术写作 · OPEN SOURCE &amp; WRITING</h2>
+          <h2 className="resume-section-title">05 / 开源与技术写作 · OPEN SOURCE &amp; WRITING</h2>
           <ul className="resume-bullets">
             {r.writingAndCommunity.map((item, idx) => (
               <li key={idx}>{item}</li>

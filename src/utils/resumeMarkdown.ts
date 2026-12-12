@@ -17,9 +17,11 @@ export function buildResumeMarkdown(resume: ResumeConfig, data: SiteData): strin
   lines.push(`- Site: ${resume.contact.site} | Blog: ${resume.contact.blog}`);
   lines.push('');
 
-  lines.push('## 个人简介');
-  lines.push(resume.summary);
-  lines.push('');
+  if (resume.summary) {
+    lines.push('## 个人简介');
+    lines.push(resume.summary);
+    lines.push('');
+  }
 
   if (resume.education.length > 0) {
     lines.push('## 教育背景');

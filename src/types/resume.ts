@@ -54,7 +54,7 @@ export interface ResumeConfig {
     blog: string;
     site: string;
   };
-  summary: string;
+  summary?: string;
   education: ResumeEducation[];
   experience: ResumeExperience[];
   projects: ResumeProject[];

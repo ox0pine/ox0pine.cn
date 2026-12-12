@@ -17,8 +17,6 @@ export const resumeConfig: ResumeConfig = {
     blog: profile.blogUrl,
     site: profile.siteUrl,
   },
-  summary:
-    '西安电子科技大学电子科学与技术硕士在读（推免），兼具高强度全栈工程落地能力与 SCI 1区 TOP 科研背景。独立设计与开源了对话式 AI 网页监控系统 WebMonitor-Agent、基于 LSP 与无外网 Docker 沙箱的自托管 Coding Agent（RepoPilot），以及三端原生多窗格编辑器 Mojian（85 Stars、3.1k 下载、入选 MyGo 官方展示）；具备 vLLM / TensorFold / RoCE 双机 TP 等大模型推理服务化经验。',
   education: [
     {
       school: '西安电子科技大学',
