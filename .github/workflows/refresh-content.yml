@@ -3,7 +3,7 @@ name: Refresh content
 on:
   workflow_dispatch:
   schedule:
-    - cron: '0 0 * * *'
+    - cron: '0 */12 * * *'
 
 permissions:
   contents: write
@@ -25,14 +25,16 @@ jobs:
       - name: Install dependencies
         run: npm ci
 
-      - name: Generate content data
+      - name: Generate terminal site data
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: npm run generate:content
 
       - name: Commit updated content
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/content.ts
+          git add data/site-data.ts public/avatar.png
           if git diff --cached --quiet; then
             echo "No content changes"
           else

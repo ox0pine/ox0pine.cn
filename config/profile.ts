@@ -1,24 +1,26 @@
 export const profile = {
   siteUrl: 'https://ox0pine.cn',
-  title: '秋风飘起黄叶落 | 文章与工具',
+  title: 'ox0pine@cn: ~ | 秋风飘起黄叶落',
   siteName: '秋风飘起黄叶落',
   author: '秋风飘起黄叶落',
   handle: 'ox0pine',
-  description: '秋风飘起黄叶落的个人主页，集中展示最近文章、GitHub 工具和常用入口。',
-  intro: '这里收拢了近来的文章、手边的工具与仍在缓缓生长的项目，像一册随时续写的个人索引。',
-  keywords: ['秋风飘起黄叶落', 'ox0pine', '个人导航', 'GitHub', '博客', '作品集'],
+  host: 'cn',
+  shell: 'zsh',
+  description:
+    '秋风飘起黄叶落的纸感终端个人主页，集中展示 GitHub Commit 日历、近期提交、公开仓库与博客文章。',
+  intro: '这里收拢了近来的代码提交、手边的工具与博客文章，像一页安静生长的纸面终端。',
+  keywords: ['秋风飘起黄叶落', 'ox0pine', '终端主页', 'GitHub', 'Commit 日历', '博客', '开源项目'],
   blogUrl: 'https://blog.ox0pine.cn/',
   githubUrl: 'https://github.com/ox0pine',
   twitterUrl: 'https://x.com/ox0pine',
   avatarUrl: 'https://avatars.githubusercontent.com/u/95489429?v=4',
   faviconPath: '/avatar.png',
-  sections: {
-    articlesEyebrow: 'Articles',
-    articlesTitle: '文章列表',
-    articlesDescription: '从博客时间线整理出的最近文章。',
-    toolsEyebrow: 'Recent Tools',
-    toolsTitle: '最近工具',
-    toolsDescription: '根据 GitHub 最近更新时间整理出的公开仓库。',
+  defaultTheme: 'paper',
+  limits: {
+    articles: 6,
+    repos: 6,
+    commits: 8,
+    languages: 6,
   },
 } as const;
 

@@ -1,23 +1,15 @@
-# 秋风飘起黄叶落
+# ox0pine@cn — 纸感终端个人主页
 
-一个基于 React、Vite 和 Base UI 的个人主页模板，默认展示：
+一个从头构建的**纸感浅色终端（Paper-Light Terminal）**个人主页，使用 React 19、TypeScript、Vite 与原生 CSS 变量系统打造（零外部 UI/图表/CSS 框架依赖），集中展示：
 
-- 最近文章
-- 最近工具 / GitHub 仓库
-- 基础社交入口
+- **`neofetch` 个人名片**：ASCII 松针徽标、社交入口、仓库/星标统计与 ANSI 色板
+- **`gh contrib` GitHub Commit 日历**：完整 52 周热力图（支持 `↑↓←→` Roving Tabindex 键盘漫游、防溢出浮层、强度档位高亮筛选、`heatmap` / `monthly` 视图切换）、连续提交 Streak 统计与交互式语言分布条
+- **`git log` 近期提交动态**：最近活跃公开仓库的真实 Commit 记录流
+- **`repos` 公开仓库**：支持按最近推送 / Star 数 / 名称排序，并与语言分布条联动筛选
+- **`blog` 最近文章**：自动抓取博客时间线
+- **真实可交互 Shell & `⌘K` 命令面板**：支持引号与 `&&` / `;` 链式解析、zsh 风格行内幽灵自动补全（`Tab` / `→`）、命令历史（`↑↓`）、虚拟只读文件系统（`ls` / `cd` / `cat` / `tree` / `grep`）、View Transitions API 圆形扩散主题切换（`paper` / `autumn` / `night` / `phosphor`）
 
-需要自己部署可以 fork 后改成自己的个人页面。
-
-## 先改哪里
-
-优先修改 `config/profile.ts`，这里集中放了可替换的个人信息：
-
-- 站点标题、作者名、简介
-- GitHub / 博客 / Twitter 链接
-- 头像地址与站点图标路径
-- 页面区块标题文案
-
-## 本地使用
+## 本地开发
 
 ```bash
 npm install
@@ -25,52 +17,34 @@ npm run generate:content
 npm run dev
 ```
 
-如果改了博客地址、GitHub 用户名或个人信息，建议重新执行一次：
+> 如果本地使用代理访问 GitHub，可通过 `NODE_USE_ENV_PROXY=1 npm run generate:content` 刷新数据。
 
-```bash
-npm run generate:content
-```
+## 常用终端命令
 
-## 数据来源
+| 命令 | 说明 |
+| --- | --- |
+| `help` | 查看命令速查表（支持点击执行） |
+| `whoami` / `neofetch` | 输出个人名片与系统概览 |
+| `gh` / `gh --monthly` | 展示 52 周 GitHub Commit 热力图或月度柱状图 |
+| `git log [-n 5]` | 查看近期 Commit 记录 |
+| `repos [--sort=stars] [--lang=Go]` | 展示与筛选公开仓库 |
+| `blog` | 查看最近博客文章 |
+| `grep <keyword>` | 全文检索仓库、Commit 与文章并高亮命中词 |
+| `ls` / `cd` / `cat` / `tree` / `pwd` | 浏览虚拟只读文件系统（`~`、`~/repos`、`~/blog`） |
+| `theme [paper\|autumn\|night\|phosphor]` | 切换终端配色主题 |
+| `open <github\|blog\|x\|repo>` | 在新标签页打开目标链接 |
+| `clear` / `reset` | 清屏或重置回完整默认视图 |
 
-- 文章列表：从 `config/profile.ts` 中的 `blogUrl` 抓取时间线
-- 最近工具：根据 `config/profile.ts` 中的 `handle` 抓取 GitHub 公开仓库
-- 生成结果写入：`data/content.ts`
+快捷键：`/` 聚焦命令行 · `Tab` 补全 · `↑↓` 历史记录 · `Ctrl+L` 清屏 · `Ctrl+C` 中断 · `⌘K / Ctrl+K` 模糊命令面板。
 
-## 部署
+## 数据同步机制
 
-推荐 fork 后直接部署到 **Vercel**：
+[scripts/generate-content.mjs](./scripts/generate-content.mjs) 汇总生成强类型静态数据文件 `data/site-data.ts`，由 [.github/workflows/refresh-content.yml](./.github/workflows/refresh-content.yml) 每 12 小时自动刷新一次（零前端 API 限流）：
 
-1. Fork 本仓库
-2. 修改 `config/profile.ts`
-3. 执行 `npm run generate:content`
-4. 推送到自己的仓库
-5. 在 Vercel 中导入该仓库并部署
+1. **GitHub Contributions 日历**：优先通过 GraphQL API（Actions 内置 `GITHUB_TOKEN`），无 Token 时自动降级解析公开贡献页 HTML。
+2. **个人统计、仓库与近期 Commit**：优先 GitHub REST API，限流时自动降级解析公开页面 HTML 与仓库 Atom Commit Feed。
+3. **博客时间线**：解析 `config/profile.ts` 中 `blogUrl` 的时间线数据。
 
-GitHub Actions 已内置自动内容刷新流程，会定时更新文章和仓库数据。
+## Fork 自定义
 
-## Claude Code Prompt：获取博客时间线
-
-如果你想让 Claude Code 帮你分析并适配博客时间线抓取，可以直接使用下面这段 prompt：
-
-```txt
-请帮我获取博客时间线数据，并适配当前项目的生成脚本。
-
-上下文：
-- 博客首页地址是：https://blog.ox0pine.cn/
-- 当前项目里生成内容的脚本在：scripts/generate-content.mjs
-- 目标是提取博客首页时间线里的最近文章，字段只需要：
-  - title
-  - href
-  - date
-- 如果首页没有标准的 <time> 或文章列表标签，请检查页面里的内联 script，看看是否存在类似 `const { types = [], posts = [] } = {...}` 或 `const timelineData = {...}` 的结构。
-- 找到后请从其 posts 数组提取数据。
-- 输出时先告诉我：
-  1. 时间线数据具体藏在哪
-  2. 文章字段是什么结构
-  3. 应该如何在脚本里稳定提取
-- 然后直接修改 scripts/generate-content.mjs，让它能稳定抓取最近 6 篇文章。
-- 修改后运行生成脚本验证结果。
-```
-
-对于当前这个博客，时间线数据就在首页内联脚本的 `const { types = [], posts = [] } = {...}` 里，`posts` 数组同时包含 `type: "article"` 与 `type: "event"` 的条目。
+优先修改 [config/profile.ts](./config/profile.ts) 中的个人信息与 `handle`，然后执行 `npm run generate:content` 即可；详情见 [PROFILE.md](./PROFILE.md)。
