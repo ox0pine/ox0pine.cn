@@ -1,7 +1,7 @@
 import type { SiteData } from '../src/types/site';
 
 export const siteData: SiteData = {
-  "generatedAt": "2026-12-12T02:44:27.857Z",
+  "generatedAt": "2026-12-13T03:43:22.534Z",
   "github": {
     "login": "ox0pine",
     "name": "秋风飘起黄叶落",
@@ -9,69 +9,23 @@ export const siteData: SiteData = {
     "followers": 44,
     "following": 35,
     "publicRepos": 20,
-    "totalStars": 191,
-    "createdAt": "",
+    "totalStars": 193,
+    "createdAt": "2021-12-03",
     "location": null
   },
   "contributions": {
-    "total": 1479,
-    "rangeStart": "2025-12-07",
-    "rangeEnd": "2026-12-12",
-    "currentStreak": 2,
+    "total": 1473,
+    "rangeStart": "2025-12-14",
+    "rangeEnd": "2026-12-13",
+    "currentStreak": 3,
     "longestStreak": 46,
-    "activeDays": 208,
-    "averagePerActiveDay": 7.1,
+    "activeDays": 203,
+    "averagePerActiveDay": 7.3,
     "maxDay": {
       "date": "2026-10-30",
       "count": 59
     },
     "weeks": [
-      {
-        "days": [
-          {
-            "date": "2025-12-07",
-            "count": 0,
-            "level": 0,
-            "weekday": 0
-          },
-          {
-            "date": "2025-12-08",
-            "count": 1,
-            "level": 1,
-            "weekday": 1
-          },
-          {
-            "date": "2025-12-09",
-            "count": 3,
-            "level": 1,
-            "weekday": 2
-          },
-          {
-            "date": "2025-12-10",
-            "count": 11,
-            "level": 1,
-            "weekday": 3
-          },
-          {
-            "date": "2025-12-11",
-            "count": 1,
-            "level": 1,
-            "weekday": 4
-          },
-          {
-            "date": "2025-12-12",
-            "count": 6,
-            "level": 1,
-            "weekday": 5
-          },
-          {
-            "date": "2025-12-13",
-            "count": 1,
-            "level": 1,
-            "weekday": 6
-          }
-        ]
-      },
       {
         "days": [
           {
@@ -2458,9 +2412,19 @@ export const siteData: SiteData = {
           },
           {
             "date": "2026-12-12",
-            "count": 1,
-            "level": 1,
+            "count": 16,
+            "level": 2,
             "weekday": 6
+          }
+        ]
+      },
+      {
+        "days": [
+          {
+            "date": "2026-12-13",
+            "count": 2,
+            "level": 1,
+            "weekday": 0
           }
         ]
       }
@@ -2524,7 +2488,7 @@ export const siteData: SiteData = {
       {
         "month": "2026-12",
         "label": "Dec",
-        "count": 44
+        "count": 61
       }
     ]
   },
@@ -2568,19 +2532,6 @@ export const siteData: SiteData = {
   ],
   "repos": [
     {
-      "name": "OSLD-HSISR",
-      "href": "https://github.com/ox0pine/OSLD-HSISR",
-      "description": "Official PyTorch implementation of \"One-Step Structured Latent Diffusion for Hyperspectral Image Super-Resolution\", IEEE TGRS 2026.",
-      "language": "Python",
-      "languageColor": "#3572a5",
-      "stars": 3,
-      "forks": 0,
-      "updatedAt": "2026-12-12",
-      "pushedAt": "2026-12-12",
-      "homepage": null,
-      "topics": []
-    },
-    {
       "name": "ox0pine.github.io",
       "href": "https://github.com/ox0pine/ox0pine.github.io",
       "description": "公开代码仓库。",
@@ -2588,9 +2539,9 @@ export const siteData: SiteData = {
       "languageColor": "#d4a72c",
       "stars": 3,
       "forks": 1,
-      "updatedAt": "2026-12-11",
-      "pushedAt": "2026-12-11",
-      "homepage": null,
+      "updatedAt": "2026-11-12",
+      "pushedAt": "2026-12-12",
+      "homepage": "https://blog.ox0pine.cn",
       "topics": []
     },
     {
@@ -2602,8 +2553,21 @@ export const siteData: SiteData = {
       "stars": 7,
       "forks": 0,
       "updatedAt": "2026-12-11",
-      "pushedAt": "2026-12-11",
-      "homepage": null,
+      "pushedAt": "2026-12-12",
+      "homepage": "https://qfpqhyl.top",
+      "topics": []
+    },
+    {
+      "name": "OSLD-HSISR",
+      "href": "https://github.com/ox0pine/OSLD-HSISR",
+      "description": "Official PyTorch implementation of \"One-Step Structured Latent Diffusion for Hyperspectral Image Super-Resolution\", IEEE TGRS 2026.",
+      "language": "Python",
+      "languageColor": "#3572a5",
+      "stars": 5,
+      "forks": 0,
+      "updatedAt": "2026-12-12",
+      "pushedAt": "2026-12-12",
+      "homepage": "https://doi.org/10.1109/TGRS.2026.3762546",
       "topics": []
     },
     {
@@ -2614,10 +2578,15 @@ export const siteData: SiteData = {
       "languageColor": "#00add8",
       "stars": 85,
       "forks": 3,
-      "updatedAt": "2026-12-11",
+      "updatedAt": "2026-12-10",
       "pushedAt": "2026-12-11",
-      "homepage": null,
-      "topics": []
+      "homepage": "https://mojian.ox0pine.cn",
+      "topics": [
+        "cross-platform",
+        "go",
+        "mygo",
+        "native-ui"
+      ]
     },
     {
       "name": "RepoPilot",
@@ -2627,10 +2596,15 @@ export const siteData: SiteData = {
       "languageColor": "#3572a5",
       "stars": 3,
       "forks": 0,
-      "updatedAt": "2026-11-26",
+      "updatedAt": "2026-11-23",
       "pushedAt": "2026-11-26",
       "homepage": null,
-      "topics": []
+      "topics": [
+        "ai-coding",
+        "developer-tools",
+        "github-issues",
+        "human-in-the-loop"
+      ]
     },
     {
       "name": "campus-connect-ddns",
@@ -2640,10 +2614,15 @@ export const siteData: SiteData = {
       "languageColor": "#3572a5",
       "stars": 1,
       "forks": 0,
-      "updatedAt": "2026-10-24",
+      "updatedAt": "2026-10-26",
       "pushedAt": "2026-10-24",
       "homepage": null,
-      "topics": []
+      "topics": [
+        "campus-network",
+        "cloudflare",
+        "ddns",
+        "keepalive"
+      ]
     }
   ],
   "commits": [
@@ -2683,7 +2662,7 @@ export const siteData: SiteData = {
       "sha": "62cf74d",
       "repo": "mojian",
       "branch": "main",
-      "message": "feat: upgrade MyGo to v0.11.1 and adapt indent detection, mixed EOL, …",
+      "message": "feat: upgrade MyGo to v0.11.1 and adapt indent detection, mixed EOL, and Markdown front matter",
       "date": "2026-12-11",
       "href": "https://github.com/ox0pine/mojian/commit/62cf74dd59aca95009d7e062e49812d7a2780c68"
     },
