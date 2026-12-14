@@ -1,22 +1,22 @@
 import type { SiteData } from '../src/types/site';
 
 export const siteData: SiteData = {
-  "generatedAt": "2026-12-13T03:43:22.534Z",
+  "generatedAt": "2026-12-14T03:02:47.904Z",
   "github": {
     "login": "ox0pine",
     "name": "秋风飘起黄叶落",
     "bio": "想做一些有意义的事情",
-    "followers": 44,
+    "followers": 43,
     "following": 35,
     "publicRepos": 20,
-    "totalStars": 193,
+    "totalStars": 194,
     "createdAt": "2021-12-03",
     "location": null
   },
   "contributions": {
-    "total": 1473,
+    "total": 1483,
     "rangeStart": "2025-12-14",
-    "rangeEnd": "2026-12-13",
+    "rangeEnd": "2026-12-14",
     "currentStreak": 3,
     "longestStreak": 46,
     "activeDays": 203,
@@ -2422,9 +2422,15 @@ export const siteData: SiteData = {
         "days": [
           {
             "date": "2026-12-13",
-            "count": 2,
+            "count": 12,
             "level": 1,
             "weekday": 0
+          },
+          {
+            "date": "2026-12-14",
+            "count": 0,
+            "level": 0,
+            "weekday": 1
           }
         ]
       }
@@ -2488,7 +2494,7 @@ export const siteData: SiteData = {
       {
         "month": "2026-12",
         "label": "Dec",
-        "count": 61
+        "count": 71
       }
     ]
   },
@@ -2540,7 +2546,7 @@ export const siteData: SiteData = {
       "stars": 3,
       "forks": 1,
       "updatedAt": "2026-11-12",
-      "pushedAt": "2026-12-12",
+      "pushedAt": "2026-12-13",
       "homepage": "https://blog.ox0pine.cn",
       "topics": []
     },
@@ -2553,7 +2559,7 @@ export const siteData: SiteData = {
       "stars": 7,
       "forks": 0,
       "updatedAt": "2026-12-11",
-      "pushedAt": "2026-12-12",
+      "pushedAt": "2026-12-13",
       "homepage": "https://qfpqhyl.top",
       "topics": []
     },
@@ -2576,9 +2582,9 @@ export const siteData: SiteData = {
       "description": "A quiet text editor for plain files: native tabs, split panes, terminals, Git and SSH projects. Built with MyGo for macOS, Linux and Windows.",
       "language": "Go",
       "languageColor": "#00add8",
-      "stars": 85,
+      "stars": 86,
       "forks": 3,
-      "updatedAt": "2026-12-10",
+      "updatedAt": "2026-12-13",
       "pushedAt": "2026-12-11",
       "homepage": "https://mojian.ox0pine.cn",
       "topics": [
