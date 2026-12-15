@@ -1,7 +1,7 @@
 import type { SiteData } from '../src/types/site';
 
 export const siteData: SiteData = {
-  "generatedAt": "2026-12-14T03:02:47.904Z",
+  "generatedAt": "2026-12-15T09:19:38.499Z",
   "github": {
     "login": "ox0pine",
     "name": "秋风飘起黄叶落",
@@ -14,12 +14,12 @@ export const siteData: SiteData = {
     "location": null
   },
   "contributions": {
-    "total": 1483,
+    "total": 1497,
     "rangeStart": "2025-12-14",
-    "rangeEnd": "2026-12-14",
-    "currentStreak": 3,
+    "rangeEnd": "2026-12-15",
+    "currentStreak": 5,
     "longestStreak": 46,
-    "activeDays": 203,
+    "activeDays": 205,
     "averagePerActiveDay": 7.3,
     "maxDay": {
       "date": "2026-10-30",
@@ -2428,9 +2428,15 @@ export const siteData: SiteData = {
           },
           {
             "date": "2026-12-14",
-            "count": 0,
-            "level": 0,
+            "count": 11,
+            "level": 1,
             "weekday": 1
+          },
+          {
+            "date": "2026-12-15",
+            "count": 3,
+            "level": 1,
+            "weekday": 2
           }
         ]
       }
@@ -2494,7 +2500,7 @@ export const siteData: SiteData = {
       {
         "month": "2026-12",
         "label": "Dec",
-        "count": 71
+        "count": 85
       }
     ]
   },
@@ -2546,7 +2552,7 @@ export const siteData: SiteData = {
       "stars": 3,
       "forks": 1,
       "updatedAt": "2026-11-12",
-      "pushedAt": "2026-12-13",
+      "pushedAt": "2026-12-14",
       "homepage": "https://blog.ox0pine.cn",
       "topics": []
     },
@@ -2559,7 +2565,7 @@ export const siteData: SiteData = {
       "stars": 7,
       "forks": 0,
       "updatedAt": "2026-12-11",
-      "pushedAt": "2026-12-13",
+      "pushedAt": "2026-12-14",
       "homepage": "https://qfpqhyl.top",
       "topics": []
     },
@@ -2571,7 +2577,7 @@ export const siteData: SiteData = {
       "languageColor": "#3572a5",
       "stars": 5,
       "forks": 0,
-      "updatedAt": "2026-12-12",
+      "updatedAt": "2026-12-14",
       "pushedAt": "2026-12-12",
       "homepage": "https://doi.org/10.1109/TGRS.2026.3762546",
       "topics": []
