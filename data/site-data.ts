@@ -1,7 +1,7 @@
 import type { SiteData } from '../src/types/site';
 
 export const siteData: SiteData = {
-  "generatedAt": "2026-12-16T20:40:47.104Z",
+  "generatedAt": "2026-12-17T04:14:47.979Z",
   "github": {
     "login": "ox0pine",
     "name": "秋风飘起黄叶落",
@@ -9,17 +9,17 @@ export const siteData: SiteData = {
     "followers": 43,
     "following": 35,
     "publicRepos": 20,
-    "totalStars": 194,
+    "totalStars": 193,
     "createdAt": "2021-12-03",
     "location": null
   },
   "contributions": {
-    "total": 1500,
+    "total": 1503,
     "rangeStart": "2025-12-14",
-    "rangeEnd": "2026-12-16",
-    "currentStreak": 6,
+    "rangeEnd": "2026-12-17",
+    "currentStreak": 7,
     "longestStreak": 46,
-    "activeDays": 206,
+    "activeDays": 207,
     "averagePerActiveDay": 7.3,
     "maxDay": {
       "date": "2026-10-30",
@@ -2443,6 +2443,12 @@ export const siteData: SiteData = {
             "count": 2,
             "level": 1,
             "weekday": 3
+          },
+          {
+            "date": "2026-12-17",
+            "count": 3,
+            "level": 1,
+            "weekday": 4
           }
         ]
       }
@@ -2506,7 +2512,7 @@ export const siteData: SiteData = {
       {
         "month": "2026-12",
         "label": "Dec",
-        "count": 88
+        "count": 91
       }
     ]
   },
@@ -2550,6 +2556,19 @@ export const siteData: SiteData = {
   ],
   "repos": [
     {
+      "name": "ox0pine.cn",
+      "href": "https://github.com/ox0pine/ox0pine.cn",
+      "description": "一个使用 React、Vite 和 Base UI 搭建的个人主页，展示最近文章与工具。「没错，正是这个页面，Github Action每天都会抓取最新的文章和仓库。」",
+      "language": "TypeScript",
+      "languageColor": "#3178c6",
+      "stars": 6,
+      "forks": 0,
+      "updatedAt": "2026-12-17",
+      "pushedAt": "2026-12-16",
+      "homepage": "https://qfpqhyl.top",
+      "topics": []
+    },
+    {
       "name": "ox0pine.github.io",
       "href": "https://github.com/ox0pine/ox0pine.github.io",
       "description": "公开代码仓库。",
@@ -2560,19 +2579,6 @@ export const siteData: SiteData = {
       "updatedAt": "2026-11-12",
       "pushedAt": "2026-12-16",
       "homepage": "https://blog.ox0pine.cn",
-      "topics": []
-    },
-    {
-      "name": "ox0pine.cn",
-      "href": "https://github.com/ox0pine/ox0pine.cn",
-      "description": "一个使用 React、Vite 和 Base UI 搭建的个人主页，展示最近文章与工具。「没错，正是这个页面，Github Action每天都会抓取最新的文章和仓库。」",
-      "language": "TypeScript",
-      "languageColor": "#3178c6",
-      "stars": 7,
-      "forks": 0,
-      "updatedAt": "2026-12-11",
-      "pushedAt": "2026-12-16",
-      "homepage": "https://qfpqhyl.top",
       "topics": []
     },
     {
