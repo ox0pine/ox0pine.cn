@@ -1,7 +1,7 @@
 import type { SiteData } from '../src/types/site';
 
 export const siteData: SiteData = {
-  "generatedAt": "2026-12-17T17:30:25.739Z",
+  "generatedAt": "2026-12-18T03:34:55.666Z",
   "github": {
     "login": "ox0pine",
     "name": "秋风飘起黄叶落",
@@ -14,12 +14,12 @@ export const siteData: SiteData = {
     "location": null
   },
   "contributions": {
-    "total": 1507,
+    "total": 1508,
     "rangeStart": "2025-12-14",
-    "rangeEnd": "2026-12-17",
-    "currentStreak": 7,
+    "rangeEnd": "2026-12-18",
+    "currentStreak": 8,
     "longestStreak": 46,
-    "activeDays": 207,
+    "activeDays": 208,
     "averagePerActiveDay": 7.3,
     "maxDay": {
       "date": "2026-10-30",
@@ -2449,6 +2449,12 @@ export const siteData: SiteData = {
             "count": 7,
             "level": 1,
             "weekday": 4
+          },
+          {
+            "date": "2026-12-18",
+            "count": 1,
+            "level": 1,
+            "weekday": 5
           }
         ]
       }
@@ -2512,7 +2518,7 @@ export const siteData: SiteData = {
       {
         "month": "2026-12",
         "label": "Dec",
-        "count": 95
+        "count": 96
       }
     ]
   },
@@ -2556,19 +2562,6 @@ export const siteData: SiteData = {
   ],
   "repos": [
     {
-      "name": "ox0pine.github.io",
-      "href": "https://github.com/ox0pine/ox0pine.github.io",
-      "description": "公开代码仓库。",
-      "language": "JavaScript",
-      "languageColor": "#d4a72c",
-      "stars": 3,
-      "forks": 1,
-      "updatedAt": "2026-11-12",
-      "pushedAt": "2026-12-17",
-      "homepage": "https://blog.ox0pine.cn",
-      "topics": []
-    },
-    {
       "name": "ox0pine.cn",
       "href": "https://github.com/ox0pine/ox0pine.cn",
       "description": "一个使用 React、Vite 和 Base UI 搭建的个人主页，展示最近文章与工具。「没错，正是这个页面，Github Action每天都会抓取最新的文章和仓库。」",
@@ -2579,6 +2572,19 @@ export const siteData: SiteData = {
       "updatedAt": "2026-12-17",
       "pushedAt": "2026-12-17",
       "homepage": "https://qfpqhyl.top",
+      "topics": []
+    },
+    {
+      "name": "ox0pine.github.io",
+      "href": "https://github.com/ox0pine/ox0pine.github.io",
+      "description": "公开代码仓库。",
+      "language": "JavaScript",
+      "languageColor": "#d4a72c",
+      "stars": 3,
+      "forks": 1,
+      "updatedAt": "2026-11-12",
+      "pushedAt": "2026-12-17",
+      "homepage": "https://blog.ox0pine.cn",
       "topics": []
     },
     {
