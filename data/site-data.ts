@@ -1,7 +1,7 @@
 import type { SiteData } from '../src/types/site';
 
 export const siteData: SiteData = {
-  "generatedAt": "2026-12-19T16:24:19.292Z",
+  "generatedAt": "2026-12-20T03:11:08.836Z",
   "github": {
     "login": "ox0pine",
     "name": "秋风飘起黄叶落",
@@ -14,64 +14,18 @@ export const siteData: SiteData = {
     "location": null
   },
   "contributions": {
-    "total": 1510,
-    "rangeStart": "2025-12-14",
-    "rangeEnd": "2026-12-19",
-    "currentStreak": 8,
+    "total": 1498,
+    "rangeStart": "2025-12-21",
+    "rangeEnd": "2026-12-20",
+    "currentStreak": 0,
     "longestStreak": 46,
-    "activeDays": 208,
-    "averagePerActiveDay": 7.3,
+    "activeDays": 202,
+    "averagePerActiveDay": 7.4,
     "maxDay": {
       "date": "2026-10-30",
       "count": 59
     },
     "weeks": [
-      {
-        "days": [
-          {
-            "date": "2025-12-14",
-            "count": 6,
-            "level": 1,
-            "weekday": 0
-          },
-          {
-            "date": "2025-12-15",
-            "count": 1,
-            "level": 1,
-            "weekday": 1
-          },
-          {
-            "date": "2025-12-16",
-            "count": 2,
-            "level": 1,
-            "weekday": 2
-          },
-          {
-            "date": "2025-12-17",
-            "count": 1,
-            "level": 1,
-            "weekday": 3
-          },
-          {
-            "date": "2025-12-18",
-            "count": 1,
-            "level": 1,
-            "weekday": 4
-          },
-          {
-            "date": "2025-12-19",
-            "count": 1,
-            "level": 1,
-            "weekday": 5
-          },
-          {
-            "date": "2025-12-20",
-            "count": 0,
-            "level": 0,
-            "weekday": 6
-          }
-        ]
-      },
       {
         "days": [
           {
@@ -2463,6 +2417,16 @@ export const siteData: SiteData = {
             "weekday": 6
           }
         ]
+      },
+      {
+        "days": [
+          {
+            "date": "2026-12-20",
+            "count": 0,
+            "level": 0,
+            "weekday": 0
+          }
+        ]
       }
     ],
     "monthly": [
@@ -2568,19 +2532,6 @@ export const siteData: SiteData = {
   ],
   "repos": [
     {
-      "name": "ox0pine.github.io",
-      "href": "https://github.com/ox0pine/ox0pine.github.io",
-      "description": "公开代码仓库。",
-      "language": "JavaScript",
-      "languageColor": "#d4a72c",
-      "stars": 3,
-      "forks": 1,
-      "updatedAt": "2026-11-12",
-      "pushedAt": "2026-12-19",
-      "homepage": "https://blog.ox0pine.cn",
-      "topics": []
-    },
-    {
       "name": "ox0pine.cn",
       "href": "https://github.com/ox0pine/ox0pine.cn",
       "description": "一个使用 React、Vite 和 Base UI 搭建的个人主页，展示最近文章与工具。「没错，正是这个页面，Github Action每天都会抓取最新的文章和仓库。」",
@@ -2591,6 +2542,19 @@ export const siteData: SiteData = {
       "updatedAt": "2026-12-17",
       "pushedAt": "2026-12-19",
       "homepage": "https://qfpqhyl.top",
+      "topics": []
+    },
+    {
+      "name": "ox0pine.github.io",
+      "href": "https://github.com/ox0pine/ox0pine.github.io",
+      "description": "公开代码仓库。",
+      "language": "JavaScript",
+      "languageColor": "#d4a72c",
+      "stars": 3,
+      "forks": 1,
+      "updatedAt": "2026-11-12",
+      "pushedAt": "2026-12-19",
+      "homepage": "https://blog.ox0pine.cn",
       "topics": []
     },
     {
