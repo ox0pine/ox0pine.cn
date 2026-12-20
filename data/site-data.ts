@@ -1,7 +1,7 @@
 import type { SiteData } from '../src/types/site';
 
 export const siteData: SiteData = {
-  "generatedAt": "2026-12-20T03:11:08.836Z",
+  "generatedAt": "2026-12-20T16:38:50.439Z",
   "github": {
     "login": "ox0pine",
     "name": "秋风飘起黄叶落",
@@ -14,12 +14,12 @@ export const siteData: SiteData = {
     "location": null
   },
   "contributions": {
-    "total": 1498,
+    "total": 1505,
     "rangeStart": "2025-12-21",
     "rangeEnd": "2026-12-20",
-    "currentStreak": 0,
+    "currentStreak": 1,
     "longestStreak": 46,
-    "activeDays": 202,
+    "activeDays": 203,
     "averagePerActiveDay": 7.4,
     "maxDay": {
       "date": "2026-10-30",
@@ -2422,8 +2422,8 @@ export const siteData: SiteData = {
         "days": [
           {
             "date": "2026-12-20",
-            "count": 0,
-            "level": 0,
+            "count": 7,
+            "level": 1,
             "weekday": 0
           }
         ]
@@ -2488,7 +2488,7 @@ export const siteData: SiteData = {
       {
         "month": "2026-12",
         "label": "Dec",
-        "count": 98
+        "count": 105
       }
     ]
   },
@@ -2532,19 +2532,6 @@ export const siteData: SiteData = {
   ],
   "repos": [
     {
-      "name": "ox0pine.cn",
-      "href": "https://github.com/ox0pine/ox0pine.cn",
-      "description": "一个使用 React、Vite 和 Base UI 搭建的个人主页，展示最近文章与工具。「没错，正是这个页面，Github Action每天都会抓取最新的文章和仓库。」",
-      "language": "TypeScript",
-      "languageColor": "#3178c6",
-      "stars": 6,
-      "forks": 0,
-      "updatedAt": "2026-12-17",
-      "pushedAt": "2026-12-19",
-      "homepage": "https://qfpqhyl.top",
-      "topics": []
-    },
-    {
       "name": "ox0pine.github.io",
       "href": "https://github.com/ox0pine/ox0pine.github.io",
       "description": "公开代码仓库。",
@@ -2553,8 +2540,21 @@ export const siteData: SiteData = {
       "stars": 3,
       "forks": 1,
       "updatedAt": "2026-11-12",
-      "pushedAt": "2026-12-19",
+      "pushedAt": "2026-12-20",
       "homepage": "https://blog.ox0pine.cn",
+      "topics": []
+    },
+    {
+      "name": "ox0pine.cn",
+      "href": "https://github.com/ox0pine/ox0pine.cn",
+      "description": "一个使用 React、Vite 和 Base UI 搭建的个人主页，展示最近文章与工具。「没错，正是这个页面，Github Action每天都会抓取最新的文章和仓库。」",
+      "language": "TypeScript",
+      "languageColor": "#3178c6",
+      "stars": 6,
+      "forks": 0,
+      "updatedAt": "2026-12-17",
+      "pushedAt": "2026-12-20",
+      "homepage": "https://qfpqhyl.top",
       "topics": []
     },
     {
