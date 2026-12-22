@@ -1,7 +1,7 @@
 import type { SiteData } from '../src/types/site';
 
 export const siteData: SiteData = {
-  "generatedAt": "2026-12-22T05:06:50.480Z",
+  "generatedAt": "2026-12-22T18:38:08.888Z",
   "github": {
     "login": "ox0pine",
     "name": "秋风飘起黄叶落",
@@ -9,17 +9,17 @@ export const siteData: SiteData = {
     "followers": 43,
     "following": 35,
     "publicRepos": 20,
-    "totalStars": 193,
+    "totalStars": 192,
     "createdAt": "2021-12-03",
     "location": null
   },
   "contributions": {
-    "total": 1508,
+    "total": 1509,
     "rangeStart": "2025-12-21",
     "rangeEnd": "2026-12-22",
-    "currentStreak": 2,
+    "currentStreak": 3,
     "longestStreak": 46,
-    "activeDays": 204,
+    "activeDays": 205,
     "averagePerActiveDay": 7.4,
     "maxDay": {
       "date": "2026-10-30",
@@ -2434,8 +2434,8 @@ export const siteData: SiteData = {
           },
           {
             "date": "2026-12-22",
-            "count": 0,
-            "level": 0,
+            "count": 1,
+            "level": 1,
             "weekday": 2
           }
         ]
@@ -2500,7 +2500,7 @@ export const siteData: SiteData = {
       {
         "month": "2026-12",
         "label": "Dec",
-        "count": 108
+        "count": 109
       }
     ]
   },
@@ -2544,19 +2544,6 @@ export const siteData: SiteData = {
   ],
   "repos": [
     {
-      "name": "ox0pine.cn",
-      "href": "https://github.com/ox0pine/ox0pine.cn",
-      "description": "一个使用 React、Vite 和 Base UI 搭建的个人主页，展示最近文章与工具。「没错，正是这个页面，Github Action每天都会抓取最新的文章和仓库。」",
-      "language": "TypeScript",
-      "languageColor": "#3178c6",
-      "stars": 6,
-      "forks": 0,
-      "updatedAt": "2026-12-17",
-      "pushedAt": "2026-12-21",
-      "homepage": "https://qfpqhyl.top",
-      "topics": []
-    },
-    {
       "name": "ox0pine.github.io",
       "href": "https://github.com/ox0pine/ox0pine.github.io",
       "description": "公开代码仓库。",
@@ -2565,8 +2552,21 @@ export const siteData: SiteData = {
       "stars": 3,
       "forks": 1,
       "updatedAt": "2026-11-12",
-      "pushedAt": "2026-12-21",
+      "pushedAt": "2026-12-22",
       "homepage": "https://blog.ox0pine.cn",
+      "topics": []
+    },
+    {
+      "name": "ox0pine.cn",
+      "href": "https://github.com/ox0pine/ox0pine.cn",
+      "description": "一个使用 React、Vite 和 Base UI 搭建的个人主页，展示最近文章与工具。「没错，正是这个页面，Github Action每天都会抓取最新的文章和仓库。」",
+      "language": "TypeScript",
+      "languageColor": "#3178c6",
+      "stars": 6,
+      "forks": 0,
+      "updatedAt": "2026-12-17",
+      "pushedAt": "2026-12-22",
+      "homepage": "https://qfpqhyl.top",
       "topics": []
     },
     {
@@ -2588,9 +2588,9 @@ export const siteData: SiteData = {
       "description": "A quiet text editor for plain files: native tabs, split panes, terminals, Git and SSH projects. Built with MyGo for macOS, Linux and Windows.",
       "language": "Go",
       "languageColor": "#00add8",
-      "stars": 86,
+      "stars": 85,
       "forks": 3,
-      "updatedAt": "2026-12-13",
+      "updatedAt": "2026-12-22",
       "pushedAt": "2026-12-11",
       "homepage": "https://mojian.ox0pine.cn",
       "topics": [
