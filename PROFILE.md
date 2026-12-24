@@ -14,7 +14,7 @@
 - `twitterUrl`：X / Twitter 地址
 - `avatarUrl` / `faviconPath`：头像与站点图标路径
 - `defaultTheme`：默认终端主题（`paper` | `autumn` | `night` | `phosphor`）
-- `limits`：文章、仓库、近期 Commit 与语言统计展示条数
+- `limits`：仓库、近期 Commit 与语言统计展示条数
 
 修改完成后执行：
 

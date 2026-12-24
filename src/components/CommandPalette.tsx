@@ -154,17 +154,6 @@ export const CommandPalette: React.FC<CommandPaletteProps> = ({
       });
     }
 
-    for (const article of data.articles) {
-      list.push({
-        id: `blog-${article.href}`,
-        title: article.title,
-        subtitle: `${article.date} · ${profile.blogUrl}`,
-        tag: 'blog',
-        keywords: `blog post article ${article.title} ${article.date}`,
-        action: () => window.open(article.href, '_blank', 'noopener,noreferrer'),
-      });
-    }
-
     return list;
   }, [data, onRunCommand, onSelectTheme]);
 
@@ -249,8 +238,8 @@ export const CommandPalette: React.FC<CommandPaletteProps> = ({
             value={query}
             onChange={(e) => setQuery(e.target.value)}
             onKeyDown={handleKeyDown}
-            placeholder="搜索命令、仓库、博客文章或切换配色主题..."
-            aria-label="Search commands, repos, articles, and themes"
+            placeholder="搜索命令、仓库或切换配色主题..."
+            aria-label="Search commands, repos, and themes"
           />
           <kbd className="kbd">ESC</kbd>
         </div>
@@ -258,7 +247,7 @@ export const CommandPalette: React.FC<CommandPaletteProps> = ({
         <div className="palette-list" role="listbox">
           {filtered.length === 0 ? (
             <div style={{ padding: '18px 12px', color: 'var(--ink-muted)', fontSize: '12.5px' }}>
-              No matching commands, repos, or articles.
+              No matching commands or repos.
             </div>
           ) : (
             filtered.map((item, idx) => (

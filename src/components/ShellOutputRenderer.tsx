@@ -6,7 +6,6 @@ import { WhoamiBlock } from './WhoamiBlock';
 import { ContributionCalendar } from './ContributionCalendar';
 import { GitLogBlock } from './GitLogBlock';
 import { ReposBlock } from './ReposBlock';
-import { BlogBlock } from './BlogBlock';
 import { GrepBlock } from './GrepBlock';
 import { ResumeBlock } from './ResumeBlock';
 
@@ -28,13 +27,12 @@ const HELP_ITEMS: ReadonlyArray<{ cmd: string; desc: string }> = [
   { cmd: 'gh --monthly', desc: '按月聚合的提交柱状图视图' },
   { cmd: 'git log', desc: '近期公开仓库 Commit 提交记录' },
   { cmd: 'repos', desc: '公开项目仓库列表（支持排序与语言筛选）' },
-  { cmd: 'blog', desc: '同步自 blog.ox0pine.cn 的最新文章' },
-  { cmd: 'grep mojian', desc: '全文搜索仓库、提交记录与文章' },
-  { cmd: 'ls -la', desc: '浏览虚拟文件系统（~, ~/repos, ~/blog）' },
+  { cmd: 'grep mojian', desc: '全文搜索仓库与提交记录' },
+  { cmd: 'ls -la', desc: '浏览虚拟文件系统（~, ~/repos）' },
   { cmd: 'tree', desc: '以目录树展示站点结构' },
   { cmd: 'cat README.md', desc: '读取虚拟文件（README.md / resume.md / stats.json）' },
   { cmd: 'theme', desc: '查看并切换终端配色方案（支持 View Transition）' },
-  { cmd: 'open github', desc: '新标签打开 github / blog / x / 任意仓库名' },
+  { cmd: 'open github', desc: '新标签打开 github / x / 任意仓库名' },
   { cmd: 'clear / reset', desc: '清屏或恢复完整首屏仪表盘' },
 ];
 
@@ -77,9 +75,6 @@ export const ShellOutputRenderer: React.FC<ShellOutputRendererProps> = ({
           onClearLanguage={() => onSelectLanguage(null)}
         />
       );
-
-    case 'blog':
-      return <BlogBlock articles={data.articles} />;
 
     case 'langs':
       return (

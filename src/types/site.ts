@@ -63,12 +63,6 @@ export interface CommitItem {
   href: string;
 }
 
-export interface ArticleItem {
-  title: string;
-  href: string;
-  date: string;
-}
-
 export interface GitHubProfileStats {
   login: string;
   name: string;
@@ -88,5 +82,4 @@ export interface SiteData {
   languages: LanguageStat[];
   repos: RepoItem[];
   commits: CommitItem[];
-  articles: ArticleItem[];
 }

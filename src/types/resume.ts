@@ -54,7 +54,6 @@ export interface ResumeConfig {
   contact: {
     email: string;
     github: string;
-    blog: string;
     site: string;
   };
   summary?: string;

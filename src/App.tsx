@@ -42,13 +42,6 @@ function createInitialSession(): SessionEntry[] {
       output: { kind: 'repos', initialSort: 'pushed' },
       status: 'ok',
     },
-    {
-      id: 'boot-blog',
-      command: 'cat ~/blog/recent.md',
-      cwd: '~',
-      output: { kind: 'blog' },
-      status: 'ok',
-    },
   ];
 }
 
@@ -204,7 +197,6 @@ export const App: React.FC = () => {
           syncedAt={siteData.generatedAt}
           onCycleTheme={(origin) => cycleTheme(origin)}
           onOpenPalette={() => setPaletteOpen(true)}
-          onOpenResume={() => handleExecute('resume')}
         />
 
         <div className="terminal-body">

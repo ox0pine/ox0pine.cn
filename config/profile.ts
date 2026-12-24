@@ -7,9 +7,9 @@ export const profile = {
   host: 'cn',
   shell: 'zsh',
   description:
-    '秋风飘起黄叶落的纸感终端个人主页，集中展示 GitHub Commit 日历、近期提交、公开仓库与博客文章。',
+    '秋风飘起黄叶落的纸感终端个人主页，集中展示 GitHub Commit 日历、近期提交与公开仓库。',
   intro: '「想做一些有意义的事情」',
-  keywords: ['秋风飘起黄叶落', 'ox0pine', '终端主页', 'GitHub', 'Commit 日历', '博客', '开源项目'],
+  keywords: ['秋风飘起黄叶落', 'ox0pine', '终端主页', 'GitHub', 'Commit 日历', '开源项目'],
   blogUrl: 'https://blog.ox0pine.cn/',
   githubUrl: 'https://github.com/ox0pine',
   twitterUrl: 'https://x.com/ox0pine',
@@ -17,7 +17,6 @@ export const profile = {
   faviconPath: '/avatar.png',
   defaultTheme: 'paper',
   limits: {
-    articles: 6,
     repos: 6,
     commits: 8,
     languages: 6,

@@ -14,7 +14,6 @@ export const resumeConfig: ResumeConfig = {
   contact: {
     email: 'ox0pine@gmail.com',
     github: profile.githubUrl,
-    blog: profile.blogUrl,
     site: profile.siteUrl,
   },
   education: [

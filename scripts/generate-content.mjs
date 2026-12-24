@@ -2,7 +2,6 @@ import { mkdir, writeFile } from 'node:fs/promises';
 import { profile } from '../config/profile.ts';
 
 const HANDLE = profile.handle;
-const BLOG_URL = profile.blogUrl;
 const GITHUB_TOKEN = process.env.GITHUB_TOKEN || process.env.GH_TOKEN || '';
 
 const MONTH_LABELS = [
@@ -103,73 +102,6 @@ function sanitizeOneLine(value) {
 function languageColor(lang) {
   if (!lang) return '#7c776b';
   return LANGUAGE_COLORS[lang] || '#6b705c';
-}
-
-/* -------------------------------------------------------------------------- */
-/*  Blog Timeline Parser                                                      */
-/* -------------------------------------------------------------------------- */
-
-const TIMELINE_PATTERNS = [
-  /const\s+timelineData\s*=\s*/,
-  /const\s*\{\s*types\s*=\s*\[\]\s*,\s*posts\s*=\s*\[\]\s*\}\s*=\s*/,
-];
-
-function findObjectEnd(text, start) {
-  let depth = 0;
-  let inString = false;
-  let escaped = false;
-
-  for (let i = start; i < text.length; i += 1) {
-    const char = text[i];
-    if (inString) {
-      if (escaped) escaped = false;
-      else if (char === '\\') escaped = true;
-      else if (char === '"') inString = false;
-      continue;
-    }
-    if (char === '"') inString = true;
-    else if (char === '{') depth += 1;
-    else if (char === '}') {
-      depth -= 1;
-      if (depth === 0) return i + 1;
-    }
-  }
-  return -1;
-}
-
-function parseArticles(html) {
-  let timelineData = null;
-  for (const pattern of TIMELINE_PATTERNS) {
-    const match = pattern.exec(html);
-    if (!match) continue;
-    const start = match.index + match[0].length;
-    const end = findObjectEnd(html, start);
-    if (end !== -1) {
-      timelineData = JSON.parse(html.slice(start, end));
-      break;
-    }
-  }
-
-  if (!timelineData) {
-    throw new Error('No timeline data found in blog homepage');
-  }
-
-  const items = [];
-  for (const post of timelineData.posts || []) {
-    const title = decodeHtmlEntities(post.title || '');
-    const href = new URL(String(post.path || '/'), BLOG_URL).toString();
-    const date = String(post.date || '').slice(0, 10);
-
-    if (!title || !date || items.some((item) => item.href === href)) {
-      continue;
-    }
-    items.push({ title, href, date });
-    if (items.length >= profile.limits.articles) {
-      break;
-    }
-  }
-
-  return items;
 }
 
 /* -------------------------------------------------------------------------- */
@@ -695,8 +627,7 @@ async function syncAvatar() {
 }
 
 async function main() {
-  const [blogHtml, userProfile, rawRepos, contributions, avatarUpdated] = await Promise.all([
-    fetchText(BLOG_URL),
+  const [userProfile, rawRepos, contributions, avatarUpdated] = await Promise.all([
     fetchUserProfile(),
     fetchRawRepos(),
     fetchContributions(),
@@ -704,10 +635,7 @@ async function main() {
   ]);
 
   const { repos, languages, totalStars, nonFork } = parseRepos(rawRepos);
-  const [articles, commits] = await Promise.all([
-    Promise.resolve(parseArticles(blogHtml)),
-    fetchRecentCommits(nonFork),
-  ]);
+  const commits = await fetchRecentCommits(nonFork);
 
   const data = {
     generatedAt: new Date().toISOString(),
@@ -726,14 +654,13 @@ async function main() {
     languages,
     repos,
     commits,
-    articles,
   };
 
   await mkdir(new URL('../data/', import.meta.url), { recursive: true });
   await writeFile(new URL('../data/site-data.ts', import.meta.url), toTsModule(data), 'utf8');
 
   console.log(
-    `Generated site-data.ts: ${data.contributions.total} contributions, ${data.repos.length} repos, ${data.commits.length} commits, ${data.articles.length} articles.${avatarUpdated ? ' Synced public/avatar.png.' : ''}`
+    `Generated site-data.ts: ${data.contributions.total} contributions, ${data.repos.length} repos, ${data.commits.length} commits.${avatarUpdated ? ' Synced public/avatar.png.' : ''}`
   );
 }
 

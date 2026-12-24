@@ -21,7 +21,6 @@ export type TerminalOutputNode =
   | { kind: 'calendar'; initialView?: CalendarViewMode }
   | { kind: 'gitlog'; limit?: number }
   | { kind: 'repos'; initialSort?: RepoSortMode; initialLang?: string | null }
-  | { kind: 'blog' }
   | { kind: 'langs' }
   | { kind: 'grep'; query: string }
   | { kind: 'ls'; path: VfsPath; entries: VfsEntry[]; long: boolean }
@@ -187,10 +186,6 @@ function executeSingle(rawCmd: string, ctx: ExecutionContext): ExecutionResult {
     };
   }
 
-  if (name === 'blog' || name === 'posts' || name === 'articles') {
-    return { entries: [makeEntry({ kind: 'blog' })], nextCwd: ctx.cwd };
-  }
-
   if (name === 'langs' || name === 'languages' || name === 'stats') {
     return { entries: [makeEntry({ kind: 'langs' })], nextCwd: ctx.cwd };
   }
@@ -225,7 +220,7 @@ function executeSingle(rawCmd: string, ctx: ExecutionContext): ExecutionResult {
             {
               kind: 'error',
               message: `ls: cannot access '${target}': No such directory`,
-              hint: `Available directories: ~, ~/repos, ~/blog`,
+              hint: `Available directories: ~, ~/repos`,
             },
             'error'
           ),
@@ -251,7 +246,7 @@ function executeSingle(rawCmd: string, ctx: ExecutionContext): ExecutionResult {
             {
               kind: 'error',
               message: `cd: no such directory: ${target}`,
-              hint: `Try: cd ~, cd ~/repos, or cd ~/blog`,
+              hint: `Try: cd ~ or cd ~/repos`,
             },
             'error'
           ),
@@ -368,7 +363,7 @@ function executeSingle(rawCmd: string, ctx: ExecutionContext): ExecutionResult {
           makeEntry(
             {
               kind: 'error',
-              message: `usage: open <github|blog|x|repo-name>`,
+              message: `usage: open <github|x|repo-name>`,
               hint: `Example: open github  or  open ${ctx.data.repos[0]?.name || 'mojian'}`,
             },
             'error'
@@ -380,7 +375,6 @@ function executeSingle(rawCmd: string, ctx: ExecutionContext): ExecutionResult {
 
     let url: string | undefined;
     if (target === 'github' || target === 'gh') url = profile.githubUrl;
-    else if (target === 'blog') url = profile.blogUrl;
     else if (target === 'x' || target === 'twitter') url = profile.twitterUrl;
     else {
       const repo = ctx.data.repos.find((r) => r.name.toLowerCase() === target);
@@ -394,7 +388,7 @@ function executeSingle(rawCmd: string, ctx: ExecutionContext): ExecutionResult {
             {
               kind: 'error',
               message: `open: cannot resolve target '${target}'`,
-              hint: `Try: open github | open blog | open x | open <repo-name>`,
+              hint: `Try: open github | open x | open <repo-name>`,
             },
             'error'
           ),

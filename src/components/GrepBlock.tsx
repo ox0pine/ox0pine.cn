@@ -63,41 +63,31 @@ export const GrepBlock: React.FC<GrepBlockProps> = ({ query, data }) => {
     }
   }
 
-  for (const article of data.articles) {
-    if (article.title.toLowerCase().includes(q) || article.date.includes(q)) {
-      hits.push({
-        source: `~/blog/${article.date}`,
-        title: article.title,
-        href: article.href,
-      });
-    }
-  }
-
   if (hits.length === 0) {
     return (
       <p className="output-text output-text--muted">
-        grep: no matches for &ldquo;{query}&rdquo; across repos, commits, or blog posts.
+        grep: no matches for &ldquo;{query}&rdquo; across repos or commits.
       </p>
     );
   }
 
   return (
-    <div className="blog-list">
+    <div className="grep-list">
       {hits.map((hit, idx) => (
         <a
           key={`${hit.source}-${idx}`}
           href={hit.href}
           target="_blank"
           rel="noopener noreferrer"
-          className="blog-row"
+          className="grep-row"
         >
           <span
-            className="blog-date"
+            className="grep-source"
             style={{ color: 'var(--accent-pine)', overflow: 'hidden', textOverflow: 'ellipsis' }}
           >
             {hit.source}
           </span>
-          <span className="blog-title">
+          <span className="grep-title">
             {highlightText(hit.title, query)}
             {hit.detail && (
               <span
@@ -112,7 +102,7 @@ export const GrepBlock: React.FC<GrepBlockProps> = ({ query, data }) => {
               </span>
             )}
           </span>
-          <span className="blog-arrow" aria-hidden="true">
+          <span className="grep-arrow" aria-hidden="true">
             ↗
           </span>
         </a>

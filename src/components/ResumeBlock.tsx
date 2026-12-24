@@ -66,12 +66,6 @@ const ResumeDocument: React.FC<{ data: SiteData }> = ({ data }) => {
               {r.contact.site.replace(/^https?:\/\//, '')}
             </a>
           </span>
-          <span>
-            <strong>Blog:</strong>{' '}
-            <a href={r.contact.blog} target="_blank" rel="noopener noreferrer" className="spec-link">
-              {r.contact.blog.replace(/^https?:\/\//, '').replace(/\/$/, '')}
-            </a>
-          </span>
         </div>
 
         <div className="resume-live-strip">

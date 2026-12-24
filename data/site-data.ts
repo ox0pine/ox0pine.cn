@@ -2714,37 +2714,5 @@ export const siteData: SiteData = {
       "date": "2026-11-26",
       "href": "https://github.com/ox0pine/RepoPilot/commit/0b801a39953679206d067598b965be92cd5e3b65"
     }
-  ],
-  "articles": [
-    {
-      "title": "感谢 mygo，也感谢 mygo！！！",
-      "href": "https://blog.ox0pine.cn/2026/11/11/mojian-five-days/",
-      "date": "2026-11-11"
-    },
-    {
-      "title": "我把 15 个 skill 装进了 OMP",
-      "href": "https://blog.ox0pine.cn/2026/11/01/omp-skills/",
-      "date": "2026-11-01"
-    },
-    {
-      "title": "我是怎么把 GitHub Actions 用成个人主页内容编辑器的",
-      "href": "https://blog.ox0pine.cn/2026/04/13/github-actions-content-editor/",
-      "date": "2026-04-13"
-    },
-    {
-      "title": "如何使用Cloudflare Tunnel",
-      "href": "https://blog.ox0pine.cn/2026/01/24/cloudflare-tunnel-guide/",
-      "date": "2026-01-24"
-    },
-    {
-      "title": "2025年「且行且歌」",
-      "href": "https://blog.ox0pine.cn/2025/12/31/2025-year-in-review/",
-      "date": "2025-12-31"
-    },
-    {
-      "title": "周记第三篇：考试？不要复习了哇",
-      "href": "https://blog.ox0pine.cn/2025/12/14/weekly-03-exams/",
-      "date": "2025-12-14"
-    }
   ]
 };

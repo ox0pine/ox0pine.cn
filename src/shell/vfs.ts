@@ -3,7 +3,7 @@ import { resumeConfig } from '../../config/resume';
 import type { SiteData } from '@/types/site';
 import { buildResumeMarkdown } from '@/utils/resumeMarkdown';
 
-export type VfsPath = '~' | '~/repos' | '~/blog';
+export type VfsPath = '~' | '~/repos';
 
 export interface VfsEntry {
   name: string;
@@ -33,73 +33,10 @@ export function resolvePath(cwd: VfsPath, target?: string): string {
 }
 
 export function isDirectory(path: string): path is VfsPath {
-  return path === '~' || path === '~/repos' || path === '~/blog';
+  return path === '~' || path === '~/repos';
 }
 
 export function listDirectory(path: VfsPath, data: SiteData): VfsEntry[] {
-  const syncDate = data.generatedAt.slice(0, 10);
-
-  if (path === '~') {
-    return [
-      {
-        name: 'repos/',
-        type: 'dir',
-        permissions: 'drwxr-xr-x',
-        size: `${data.repos.length} items`,
-        date: data.repos[0]?.pushedAt || syncDate,
-        description: 'GitHub public repositories',
-      },
-      {
-        name: 'blog/',
-        type: 'dir',
-        permissions: 'drwxr-xr-x',
-        size: `${data.articles.length} items`,
-        date: data.articles[0]?.date || syncDate,
-        description: 'Recent posts synced from blog.ox0pine.cn',
-      },
-      {
-        name: 'README.md',
-        type: 'file',
-        permissions: '-rw-r--r--',
-        size: '1.2K',
-        date: syncDate,
-        description: 'Terminal homepage overview & shortcuts',
-      },
-      {
-        name: 'resume.md',
-        type: 'file',
-        permissions: '-rw-r--r--',
-        size: '2.8K',
-        date: syncDate,
-        description: 'AI Application / Full-Stack Engineer resume (printable PDF)',
-      },
-      {
-        name: 'profile.ts',
-        type: 'file',
-        permissions: '-rw-r--r--',
-        size: '0.9K',
-        date: syncDate,
-        description: 'Site identity & links configuration',
-      },
-      {
-        name: 'stats.json',
-        type: 'file',
-        permissions: '-r--r--r--',
-        size: '0.6K',
-        date: syncDate,
-        description: 'GitHub contributions & language metrics',
-      },
-      {
-        name: '.zshrc',
-        type: 'file',
-        permissions: '-rw-r--r--',
-        size: '0.5K',
-        date: syncDate,
-        description: 'Interactive shell configuration',
-      },
-    ];
-  }
-
   if (path === '~/repos') {
     return data.repos.map((repo) => ({
       name: repo.name,
@@ -112,15 +49,58 @@ export function listDirectory(path: VfsPath, data: SiteData): VfsEntry[] {
     }));
   }
 
-  return data.articles.map((article) => ({
-    name: `${article.date}-${article.title}.md`,
-    type: 'link',
-    permissions: '-rw-r--r--',
-    size: 'post',
-    date: article.date,
-    description: article.title,
-    href: article.href,
-  }));
+  const syncDate = data.generatedAt.slice(0, 10);
+
+  return [
+    {
+      name: 'repos/',
+      type: 'dir',
+      permissions: 'drwxr-xr-x',
+      size: `${data.repos.length} items`,
+      date: data.repos[0]?.pushedAt || syncDate,
+      description: 'GitHub public repositories',
+    },
+    {
+      name: 'README.md',
+      type: 'file',
+      permissions: '-rw-r--r--',
+      size: '1.2K',
+      date: syncDate,
+      description: 'Terminal homepage overview & shortcuts',
+    },
+    {
+      name: 'resume.md',
+      type: 'file',
+      permissions: '-rw-r--r--',
+      size: '2.8K',
+      date: syncDate,
+      description: 'AI Application / Full-Stack Engineer resume (printable PDF)',
+    },
+    {
+      name: 'profile.ts',
+      type: 'file',
+      permissions: '-rw-r--r--',
+      size: '0.9K',
+      date: syncDate,
+      description: 'Site identity & links configuration',
+    },
+    {
+      name: 'stats.json',
+      type: 'file',
+      permissions: '-r--r--r--',
+      size: '0.6K',
+      date: syncDate,
+      description: 'GitHub contributions & language metrics',
+    },
+    {
+      name: '.zshrc',
+      type: 'file',
+      permissions: '-rw-r--r--',
+      size: '0.5K',
+      date: syncDate,
+      description: 'Interactive shell configuration',
+    },
+  ];
 }
 
 export function readVirtualFile(path: string, data: SiteData): string | null {
@@ -137,8 +117,7 @@ export function readVirtualFile(path: string, data: SiteData): string | null {
       `  gh / calendar          52-week GitHub contribution heatmap & streaks`,
       `  git log                Recent public repository commits`,
       `  repos / ls ~/repos     Active public repositories`,
-      `  blog / ls ~/blog       Latest posts from ${profile.blogUrl}`,
-      `  grep <keyword>         Full-text search across repos, commits & posts`,
+      `  grep <keyword>         Full-text search across repos & commits`,
       `  theme <name>           Switch palette (paper | autumn | night | phosphor)`,
       `  ⌘K / Ctrl+K            Open fuzzy command palette`,
       ``,
@@ -194,7 +173,6 @@ export function readVirtualFile(path: string, data: SiteData): string | null {
       `alias ll="ls -la"`,
       `alias g="gh contrib"`,
       `alias gl="git log --oneline"`,
-      `alias posts="blog"`,
     ].join('\n');
   }
 
@@ -208,18 +186,13 @@ export function buildTreeLines(data: SiteData): string[] {
   lines.push('├── profile.ts');
   lines.push('├── stats.json');
   lines.push('├── .zshrc');
-  lines.push('├── repos/');
+  lines.push('└── repos/');
   data.repos.forEach((repo, idx) => {
     const branch = idx === data.repos.length - 1 ? '└──' : '├──';
     const lang = repo.language ? ` [${repo.language}]` : '';
-    lines.push(`│   ${branch} ${repo.name}${lang}`);
-  });
-  lines.push('└── blog/');
-  data.articles.forEach((article, idx) => {
-    const branch = idx === data.articles.length - 1 ? '└──' : '├──';
-    lines.push(`    ${branch} ${article.date}  ${article.title}`);
+    lines.push(`    ${branch} ${repo.name}${lang}`);
   });
   lines.push('');
-  lines.push(`2 directories, ${5 + data.repos.length + data.articles.length} entries`);
+  lines.push(`1 directory, ${5 + data.repos.length} entries`);
   return lines;
 }

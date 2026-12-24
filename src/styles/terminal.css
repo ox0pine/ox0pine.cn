@@ -1243,16 +1243,16 @@ input {
 }
 
 /* ==========================================================================
-   Blog Posts Block
+   Grep Results Block
    ========================================================================== */
 
-.blog-list {
+.grep-list {
   border: 1px solid var(--border-subtle);
   border-radius: 6px;
   overflow: hidden;
 }
 
-.blog-row {
+.grep-row {
   display: grid;
   grid-template-columns: 92px 1fr auto;
   align-items: baseline;
@@ -1262,33 +1262,33 @@ input {
   transition: background-color 120ms ease;
 }
 
-.blog-row:last-child {
+.grep-row:last-child {
   border-bottom: none;
 }
 
-.blog-row:hover {
+.grep-row:hover {
   background-color: var(--bg-hover);
 }
 
-.blog-date {
+.grep-source {
   font-size: 12px;
   color: var(--ink-muted);
 }
 
-.blog-title {
+.grep-title {
   font-family: var(--font-sans);
   font-size: 13px;
   color: var(--ink-primary);
   font-weight: 500;
 }
 
-.blog-arrow {
+.grep-arrow {
   font-size: 12px;
   color: var(--ink-faint);
   transition: transform 140ms ease, color 140ms ease;
 }
 
-.blog-row:hover .blog-arrow {
+.grep-row:hover .grep-arrow {
   color: var(--accent-pine);
   transform: translateX(3px);
 }
@@ -1759,11 +1759,11 @@ input {
     grid-column: 2 / 4;
   }
 
-  .blog-row {
+  .grep-row {
     grid-template-columns: 1fr auto;
   }
 
-  .blog-date {
+  .grep-source {
     grid-column: 1 / -1;
     font-size: 11px;
   }

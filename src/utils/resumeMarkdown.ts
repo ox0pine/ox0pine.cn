@@ -14,7 +14,7 @@ export function buildResumeMarkdown(resume: ResumeConfig, data: SiteData): strin
   lines.push(
     `- GitHub: ${resume.contact.github} (${data.contributions.total.toLocaleString()} commits/yr · ★ ${data.github.totalStars} stars · ${data.contributions.longestStreak}d streak)`
   );
-  lines.push(`- Site: ${resume.contact.site} | Blog: ${resume.contact.blog}`);
+  lines.push(`- Site: ${resume.contact.site}`);
   lines.push('');
 
   if (resume.education.length > 0) {
