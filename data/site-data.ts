@@ -1,25 +1,25 @@
 import type { SiteData } from '../src/types/site';
 
 export const siteData: SiteData = {
-  "generatedAt": "2026-12-23T18:32:29.766Z",
+  "generatedAt": "2026-12-24T04:31:29.082Z",
   "github": {
     "login": "ox0pine",
     "name": "秋风飘起黄叶落",
     "bio": "想做一些有意义的事情",
     "followers": 43,
     "following": 35,
-    "publicRepos": 20,
-    "totalStars": 192,
+    "publicRepos": 19,
+    "totalStars": 189,
     "createdAt": "2021-12-03",
     "location": null
   },
   "contributions": {
-    "total": 1512,
+    "total": 1514,
     "rangeStart": "2025-12-21",
-    "rangeEnd": "2026-12-23",
-    "currentStreak": 4,
+    "rangeEnd": "2026-12-24",
+    "currentStreak": 5,
     "longestStreak": 46,
-    "activeDays": 206,
+    "activeDays": 207,
     "averagePerActiveDay": 7.3,
     "maxDay": {
       "date": "2026-10-30",
@@ -2443,6 +2443,12 @@ export const siteData: SiteData = {
             "count": 3,
             "level": 1,
             "weekday": 3
+          },
+          {
+            "date": "2026-12-24",
+            "count": 2,
+            "level": 1,
+            "weekday": 4
           }
         ]
       }
@@ -2506,7 +2512,7 @@ export const siteData: SiteData = {
       {
         "month": "2026-12",
         "label": "Dec",
-        "count": 112
+        "count": 114
       }
     ]
   },
@@ -2514,54 +2520,41 @@ export const siteData: SiteData = {
     {
       "name": "Python",
       "count": 9,
-      "percentage": 52.9,
+      "percentage": 56.3,
       "color": "#3572a5"
-    },
-    {
-      "name": "JavaScript",
-      "count": 2,
-      "percentage": 11.8,
-      "color": "#d4a72c"
     },
     {
       "name": "TypeScript",
       "count": 1,
-      "percentage": 5.9,
+      "percentage": 6.3,
       "color": "#3178c6"
     },
     {
       "name": "Go",
       "count": 1,
-      "percentage": 5.9,
+      "percentage": 6.3,
       "color": "#00add8"
     },
     {
       "name": "Shell",
       "count": 1,
-      "percentage": 5.9,
+      "percentage": 6.3,
       "color": "#4f8a5b"
+    },
+    {
+      "name": "JavaScript",
+      "count": 1,
+      "percentage": 6.3,
+      "color": "#d4a72c"
     },
     {
       "name": "Jupyter Notebook",
       "count": 1,
-      "percentage": 5.9,
+      "percentage": 6.3,
       "color": "#6b705c"
     }
   ],
   "repos": [
-    {
-      "name": "ox0pine.github.io",
-      "href": "https://github.com/ox0pine/ox0pine.github.io",
-      "description": "公开代码仓库。",
-      "language": "JavaScript",
-      "languageColor": "#d4a72c",
-      "stars": 3,
-      "forks": 1,
-      "updatedAt": "2026-11-12",
-      "pushedAt": "2026-12-23",
-      "homepage": "https://blog.ox0pine.cn",
-      "topics": []
-    },
     {
       "name": "ox0pine.cn",
       "href": "https://github.com/ox0pine/ox0pine.cn",
@@ -2641,17 +2634,22 @@ export const siteData: SiteData = {
         "ddns",
         "keepalive"
       ]
+    },
+    {
+      "name": "MindFlow",
+      "href": "https://github.com/ox0pine/MindFlow",
+      "description": "MindFlow 是一个智能工作流应用，将 AI 聊天、知识管理和任务提醒完美整合。通过对话生成文档、自动创建任务并设置邮件提醒，让您的工作流更加高效。",
+      "language": "Python",
+      "languageColor": "#3572a5",
+      "stars": 2,
+      "forks": 0,
+      "updatedAt": "2026-10-09",
+      "pushedAt": "2026-02-08",
+      "homepage": null,
+      "topics": []
     }
   ],
   "commits": [
-    {
-      "sha": "7293ece",
-      "repo": "ox0pine.github.io",
-      "branch": "main",
-      "message": "chore(twitter): 更新 X 动态快照",
-      "date": "2026-12-15",
-      "href": "https://github.com/ox0pine/ox0pine.github.io/commit/7293ece540de791a0ad5ab0376704420bd26a35e"
-    },
     {
       "sha": "b84e905",
       "repo": "OSLD-HSISR",
@@ -2693,20 +2691,28 @@ export const siteData: SiteData = {
       "href": "https://github.com/ox0pine/mojian/commit/62cf74dd59aca95009d7e062e49812d7a2780c68"
     },
     {
-      "sha": "356684f",
-      "repo": "ox0pine.github.io",
+      "sha": "225977e",
+      "repo": "RepoPilot",
       "branch": "main",
-      "message": "chore(twitter): 更新 X 动态快照",
-      "date": "2026-12-10",
-      "href": "https://github.com/ox0pine/ox0pine.github.io/commit/356684fdefd6e43a806a6c46098ad1ef9c1bc279"
+      "message": "test(environments): handle process disappearance on Linux CI",
+      "date": "2026-11-26",
+      "href": "https://github.com/ox0pine/RepoPilot/commit/225977e0d3dae7b5d6bfa06f27dfe1e239d5df76"
     },
     {
-      "sha": "659443e",
-      "repo": "ox0pine.github.io",
+      "sha": "1a54222",
+      "repo": "RepoPilot",
       "branch": "main",
-      "message": "chore(twitter): 更新 X 动态快照",
-      "date": "2026-11-30",
-      "href": "https://github.com/ox0pine/ox0pine.github.io/commit/659443e5e300c6ee16338f3bc3f24d4fa4c5dfec"
+      "message": "docs: record lease recovery and artifact safeguards",
+      "date": "2026-11-26",
+      "href": "https://github.com/ox0pine/RepoPilot/commit/1a54222aed8955d5b494a56b0cd60bcf5fd9f83f"
+    },
+    {
+      "sha": "0b801a3",
+      "repo": "RepoPilot",
+      "branch": "main",
+      "message": "fix(deploy): pass execution check timeouts to services",
+      "date": "2026-11-26",
+      "href": "https://github.com/ox0pine/RepoPilot/commit/0b801a39953679206d067598b965be92cd5e3b65"
     }
   ],
   "articles": [
