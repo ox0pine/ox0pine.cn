@@ -32,7 +32,7 @@ const HELP_ITEMS: ReadonlyArray<{ cmd: string; desc: string }> = [
   { cmd: 'tree', desc: '以目录树展示站点结构' },
   { cmd: 'cat README.md', desc: '读取虚拟文件（README.md / resume.md / stats.json）' },
   { cmd: 'theme', desc: '查看并切换终端配色方案（支持 View Transition）' },
-  { cmd: 'open github', desc: '新标签打开 github / x / 任意仓库名' },
+  { cmd: 'open github', desc: '新标签打开 github / 任意仓库名' },
   { cmd: 'clear / reset', desc: '清屏或恢复完整首屏仪表盘' },
 ];
 

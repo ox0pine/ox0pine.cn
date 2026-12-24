@@ -72,20 +72,6 @@ export const WhoamiBlock: React.FC<WhoamiBlockProps> = ({ data }) => {
           </div>
 
           <div className="spec-row">
-            <span className="spec-key">x / tw</span>
-            <span className="spec-val">
-              <a
-                href={profile.twitterUrl}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="spec-link"
-              >
-                x.com/{profile.handle}
-              </a>
-            </span>
-          </div>
-
-          <div className="spec-row">
             <span className="spec-key">stats</span>
             <span className="spec-val">
               {github.publicRepos} repos · ★ {github.totalStars} · {github.followers} followers

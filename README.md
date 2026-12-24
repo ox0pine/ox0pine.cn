@@ -32,7 +32,7 @@ npm run dev
 | `grep <keyword>` | 全文检索仓库与 Commit 并高亮命中词 |
 | `ls` / `cd` / `cat` / `tree` / `pwd` | 浏览虚拟只读文件系统（`~`、`~/repos`） |
 | `theme [paper\|autumn\|night\|phosphor]` | 切换终端配色主题 |
-| `open <github\|x\|repo>` | 在新标签页打开目标链接 |
+| `open <github\|repo>` | 在新标签页打开目标链接 |
 | `clear` / `reset` | 清屏或重置回完整默认视图 |
 
 快捷键：`/` 聚焦命令行 · `Tab` 补全 · `↑↓` 历史记录 · `Ctrl+L` 清屏 · `Ctrl+C` 中断 · `⌘K / Ctrl+K` 模糊命令面板。

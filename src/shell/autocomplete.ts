@@ -29,7 +29,6 @@ export const PRIMARY_COMMANDS = [
 
 const FILES = ['README.md', 'resume.md', 'profile.ts', 'stats.json', '.zshrc'];
 const DIRS = ['~', '~/repos', 'repos'];
-const OPEN_TARGETS = ['github', 'x', 'twitter'];
 
 export interface CompletionResult {
   suggestion: string; // full completed line for inline ghost display
@@ -71,7 +70,7 @@ export function getAutocomplete(input: string, data: SiteData): CompletionResult
   } else if (cmd === 'ls' || cmd === 'll') {
     pool = [...DIRS, '-la'];
   } else if (cmd === 'open') {
-    pool = [...OPEN_TARGETS, ...data.repos.map((r) => r.name)];
+    pool = ['github', ...data.repos.map((r) => r.name)];
   } else if (cmd === 'gh' || cmd === 'calendar') {
     pool = ['--monthly', '--grid', '--stats'];
   } else if (cmd === 'resume' || cmd === 'cv') {

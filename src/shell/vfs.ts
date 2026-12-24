@@ -135,9 +135,7 @@ export function readVirtualFile(path: string, data: SiteData): string | null {
       `  siteName: '${profile.siteName}',`,
       `  handle: '${profile.handle}',`,
       `  siteUrl: '${profile.siteUrl}',`,
-      `  blogUrl: '${profile.blogUrl}',`,
       `  githubUrl: '${profile.githubUrl}',`,
-      `  twitterUrl: '${profile.twitterUrl}',`,
       `  defaultTheme: '${profile.defaultTheme}',`,
       `} as const;`,
     ].join('\n');

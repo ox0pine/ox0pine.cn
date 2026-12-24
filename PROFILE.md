@@ -9,9 +9,7 @@
 - `handle`：GitHub 用户名（用于自动抓取 Commit 日历、仓库与近期提交）
 - `host`：终端提示符主机名（显示为 `handle@host:~$`）
 - `siteUrl`：部署后的正式域名
-- `blogUrl`：博客地址
 - `githubUrl`：GitHub 主页
-- `twitterUrl`：X / Twitter 地址
 - `avatarUrl` / `faviconPath`：头像与站点图标路径
 - `defaultTheme`：默认终端主题（`paper` | `autumn` | `night` | `phosphor`）
 - `limits`：仓库、近期 Commit 与语言统计展示条数

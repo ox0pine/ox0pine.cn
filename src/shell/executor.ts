@@ -363,7 +363,7 @@ function executeSingle(rawCmd: string, ctx: ExecutionContext): ExecutionResult {
           makeEntry(
             {
               kind: 'error',
-              message: `usage: open <github|x|repo-name>`,
+              message: `usage: open <github|repo-name>`,
               hint: `Example: open github  or  open ${ctx.data.repos[0]?.name || 'mojian'}`,
             },
             'error'
@@ -375,7 +375,6 @@ function executeSingle(rawCmd: string, ctx: ExecutionContext): ExecutionResult {
 
     let url: string | undefined;
     if (target === 'github' || target === 'gh') url = profile.githubUrl;
-    else if (target === 'x' || target === 'twitter') url = profile.twitterUrl;
     else {
       const repo = ctx.data.repos.find((r) => r.name.toLowerCase() === target);
       if (repo) url = repo.href;
@@ -388,7 +387,7 @@ function executeSingle(rawCmd: string, ctx: ExecutionContext): ExecutionResult {
             {
               kind: 'error',
               message: `open: cannot resolve target '${target}'`,
-              hint: `Try: open github | open x | open <repo-name>`,
+              hint: `Try: open github | open <repo-name>`,
             },
             'error'
           ),
