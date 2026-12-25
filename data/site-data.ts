@@ -1,25 +1,25 @@
 import type { SiteData } from '../src/types/site';
 
 export const siteData: SiteData = {
-  "generatedAt": "2026-12-25T04:10:18.686Z",
+  "generatedAt": "2026-12-25T18:12:09.239Z",
   "github": {
     "login": "ox0pine",
     "name": "秋风飘起黄叶落",
     "bio": "想做一些有意义的事情",
     "followers": 44,
-    "following": 35,
+    "following": 36,
     "publicRepos": 19,
     "totalStars": 191,
     "createdAt": "2021-12-03",
     "location": null
   },
   "contributions": {
-    "total": 1516,
+    "total": 1518,
     "rangeStart": "2025-12-21",
     "rangeEnd": "2026-12-25",
-    "currentStreak": 5,
+    "currentStreak": 6,
     "longestStreak": 46,
-    "activeDays": 207,
+    "activeDays": 208,
     "averagePerActiveDay": 7.3,
     "maxDay": {
       "date": "2026-10-30",
@@ -2452,8 +2452,8 @@ export const siteData: SiteData = {
           },
           {
             "date": "2026-12-25",
-            "count": 0,
-            "level": 0,
+            "count": 2,
+            "level": 1,
             "weekday": 5
           }
         ]
@@ -2518,7 +2518,7 @@ export const siteData: SiteData = {
       {
         "month": "2026-12",
         "label": "Dec",
-        "count": 116
+        "count": 118
       }
     ]
   },
@@ -2570,7 +2570,7 @@ export const siteData: SiteData = {
       "stars": 6,
       "forks": 0,
       "updatedAt": "2026-12-17",
-      "pushedAt": "2026-12-24",
+      "pushedAt": "2026-12-25",
       "homepage": "https://qfpqhyl.top",
       "topics": []
     },
