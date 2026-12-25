@@ -1,22 +1,22 @@
 import type { SiteData } from '../src/types/site';
 
 export const siteData: SiteData = {
-  "generatedAt": "2026-12-24T18:11:01.918Z",
+  "generatedAt": "2026-12-25T04:10:18.686Z",
   "github": {
     "login": "ox0pine",
     "name": "秋风飘起黄叶落",
     "bio": "想做一些有意义的事情",
-    "followers": 43,
+    "followers": 44,
     "following": 35,
     "publicRepos": 19,
-    "totalStars": 189,
+    "totalStars": 191,
     "createdAt": "2021-12-03",
     "location": null
   },
   "contributions": {
     "total": 1516,
     "rangeStart": "2025-12-21",
-    "rangeEnd": "2026-12-24",
+    "rangeEnd": "2026-12-25",
     "currentStreak": 5,
     "longestStreak": 46,
     "activeDays": 207,
@@ -2449,6 +2449,12 @@ export const siteData: SiteData = {
             "count": 4,
             "level": 1,
             "weekday": 4
+          },
+          {
+            "date": "2026-12-25",
+            "count": 0,
+            "level": 0,
+            "weekday": 5
           }
         ]
       }
@@ -2574,9 +2580,9 @@ export const siteData: SiteData = {
       "description": "Official PyTorch implementation of \"One-Step Structured Latent Diffusion for Hyperspectral Image Super-Resolution\", IEEE TGRS 2026.",
       "language": "Python",
       "languageColor": "#3572a5",
-      "stars": 5,
+      "stars": 6,
       "forks": 1,
-      "updatedAt": "2026-12-14",
+      "updatedAt": "2026-12-25",
       "pushedAt": "2026-12-12",
       "homepage": "https://doi.org/10.1109/TGRS.2026.3762546",
       "topics": []
@@ -2587,9 +2593,9 @@ export const siteData: SiteData = {
       "description": "A quiet text editor for plain files: native tabs, split panes, terminals, Git and SSH projects. Built with MyGo for macOS, Linux and Windows.",
       "language": "Go",
       "languageColor": "#00add8",
-      "stars": 85,
+      "stars": 86,
       "forks": 3,
-      "updatedAt": "2026-12-22",
+      "updatedAt": "2026-12-25",
       "pushedAt": "2026-12-11",
       "homepage": "https://mojian.ox0pine.cn",
       "topics": [
