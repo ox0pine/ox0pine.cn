@@ -1,7 +1,7 @@
 import type { SiteData } from '../src/types/site';
 
 export const siteData: SiteData = {
-  "generatedAt": "2026-12-26T04:08:19.555Z",
+  "generatedAt": "2026-12-26T17:13:17.101Z",
   "github": {
     "login": "ox0pine",
     "name": "秋风飘起黄叶落",
@@ -9,7 +9,7 @@ export const siteData: SiteData = {
     "followers": 44,
     "following": 36,
     "publicRepos": 19,
-    "totalStars": 191,
+    "totalStars": 192,
     "createdAt": "2021-12-03",
     "location": null
   },
@@ -2576,7 +2576,7 @@ export const siteData: SiteData = {
       "stars": 6,
       "forks": 0,
       "updatedAt": "2026-12-17",
-      "pushedAt": "2026-12-25",
+      "pushedAt": "2026-12-26",
       "homepage": "https://qfpqhyl.top",
       "topics": []
     },
@@ -2599,9 +2599,9 @@ export const siteData: SiteData = {
       "description": "A quiet text editor for plain files: native tabs, split panes, terminals, Git and SSH projects. Built with MyGo for macOS, Linux and Windows.",
       "language": "Go",
       "languageColor": "#00add8",
-      "stars": 86,
+      "stars": 87,
       "forks": 3,
-      "updatedAt": "2026-12-25",
+      "updatedAt": "2026-12-26",
       "pushedAt": "2026-12-11",
       "homepage": "https://mojian.ox0pine.cn",
       "topics": [
