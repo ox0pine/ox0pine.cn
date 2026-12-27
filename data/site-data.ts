@@ -1,7 +1,7 @@
 import type { SiteData } from '../src/types/site';
 
 export const siteData: SiteData = {
-  "generatedAt": "2026-12-26T17:13:17.101Z",
+  "generatedAt": "2026-12-27T03:50:01.597Z",
   "github": {
     "login": "ox0pine",
     "name": "秋风飘起黄叶落",
@@ -14,64 +14,18 @@ export const siteData: SiteData = {
     "location": null
   },
   "contributions": {
-    "total": 1519,
-    "rangeStart": "2025-12-21",
-    "rangeEnd": "2026-12-26",
-    "currentStreak": 7,
+    "total": 1461,
+    "rangeStart": "2025-12-28",
+    "rangeEnd": "2026-12-27",
+    "currentStreak": 8,
     "longestStreak": 46,
-    "activeDays": 209,
-    "averagePerActiveDay": 7.3,
+    "activeDays": 205,
+    "averagePerActiveDay": 7.1,
     "maxDay": {
       "date": "2026-10-30",
       "count": 59
     },
     "weeks": [
-      {
-        "days": [
-          {
-            "date": "2025-12-21",
-            "count": 22,
-            "level": 2,
-            "weekday": 0
-          },
-          {
-            "date": "2025-12-22",
-            "count": 2,
-            "level": 1,
-            "weekday": 1
-          },
-          {
-            "date": "2025-12-23",
-            "count": 28,
-            "level": 3,
-            "weekday": 2
-          },
-          {
-            "date": "2025-12-24",
-            "count": 2,
-            "level": 1,
-            "weekday": 3
-          },
-          {
-            "date": "2025-12-25",
-            "count": 6,
-            "level": 1,
-            "weekday": 4
-          },
-          {
-            "date": "2025-12-26",
-            "count": 0,
-            "level": 0,
-            "weekday": 5
-          },
-          {
-            "date": "2025-12-27",
-            "count": 0,
-            "level": 0,
-            "weekday": 6
-          }
-        ]
-      },
       {
         "days": [
           {
@@ -2463,6 +2417,16 @@ export const siteData: SiteData = {
             "weekday": 6
           }
         ]
+      },
+      {
+        "days": [
+          {
+            "date": "2026-12-27",
+            "count": 2,
+            "level": 1,
+            "weekday": 0
+          }
+        ]
       }
     ],
     "monthly": [
@@ -2524,7 +2488,7 @@ export const siteData: SiteData = {
       {
         "month": "2026-12",
         "label": "Dec",
-        "count": 119
+        "count": 121
       }
     ]
   },
