@@ -1,12 +1,12 @@
 import type { SiteData } from '../src/types/site';
 
 export const siteData: SiteData = {
-  "generatedAt": "2026-12-29T19:30:16.013Z",
+  "generatedAt": "2026-12-30T04:33:12.734Z",
   "github": {
     "login": "ox0pine",
     "name": "秋风飘起黄叶落",
     "bio": "想做一些有意义的事情",
-    "followers": 44,
+    "followers": 45,
     "following": 37,
     "publicRepos": 19,
     "totalStars": 192,
@@ -14,12 +14,12 @@ export const siteData: SiteData = {
     "location": null
   },
   "contributions": {
-    "total": 1468,
+    "total": 1469,
     "rangeStart": "2025-12-28",
-    "rangeEnd": "2026-12-29",
-    "currentStreak": 1,
+    "rangeEnd": "2026-12-30",
+    "currentStreak": 2,
     "longestStreak": 46,
-    "activeDays": 206,
+    "activeDays": 207,
     "averagePerActiveDay": 7.1,
     "maxDay": {
       "date": "2026-10-30",
@@ -2437,6 +2437,12 @@ export const siteData: SiteData = {
             "count": 5,
             "level": 1,
             "weekday": 2
+          },
+          {
+            "date": "2026-12-30",
+            "count": 1,
+            "level": 1,
+            "weekday": 3
           }
         ]
       }
@@ -2500,7 +2506,7 @@ export const siteData: SiteData = {
       {
         "month": "2026-12",
         "label": "Dec",
-        "count": 128
+        "count": 129
       }
     ]
   },
