@@ -1,7 +1,7 @@
 import type { SiteData } from '../src/types/site';
 
 export const siteData: SiteData = {
-  "generatedAt": "2026-12-30T04:33:12.734Z",
+  "generatedAt": "2026-12-30T23:22:07.524Z",
   "github": {
     "login": "ox0pine",
     "name": "秋风飘起黄叶落",
@@ -14,7 +14,7 @@ export const siteData: SiteData = {
     "location": null
   },
   "contributions": {
-    "total": 1469,
+    "total": 1473,
     "rangeStart": "2025-12-28",
     "rangeEnd": "2026-12-30",
     "currentStreak": 2,
@@ -2440,7 +2440,7 @@ export const siteData: SiteData = {
           },
           {
             "date": "2026-12-30",
-            "count": 1,
+            "count": 5,
             "level": 1,
             "weekday": 3
           }
@@ -2506,7 +2506,7 @@ export const siteData: SiteData = {
       {
         "month": "2026-12",
         "label": "Dec",
-        "count": 129
+        "count": 133
       }
     ]
   },
@@ -2558,7 +2558,7 @@ export const siteData: SiteData = {
       "stars": 6,
       "forks": 0,
       "updatedAt": "2026-12-17",
-      "pushedAt": "2026-12-29",
+      "pushedAt": "2026-12-30",
       "homepage": "https://qfpqhyl.top",
       "topics": []
     },
