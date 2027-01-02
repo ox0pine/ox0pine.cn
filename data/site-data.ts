@@ -1,7 +1,7 @@
 import type { SiteData } from '../src/types/site';
 
 export const siteData: SiteData = {
-  "generatedAt": "2027-01-02T04:28:35.945Z",
+  "generatedAt": "2027-01-02T17:47:30.135Z",
   "github": {
     "login": "ox0pine",
     "name": "秋风飘起黄叶落",
@@ -14,16 +14,16 @@ export const siteData: SiteData = {
     "location": null
   },
   "contributions": {
-    "total": 1478,
+    "total": 1489,
     "rangeStart": "2025-12-28",
     "rangeEnd": "2027-01-02",
-    "currentStreak": 4,
+    "currentStreak": 5,
     "longestStreak": 46,
-    "activeDays": 209,
+    "activeDays": 210,
     "averagePerActiveDay": 7.1,
     "maxDay": {
       "date": "2026-10-30",
-      "count": 59
+      "count": 58
     },
     "weeks": [
       {
@@ -2038,7 +2038,7 @@ export const siteData: SiteData = {
           },
           {
             "date": "2026-10-30",
-            "count": 59,
+            "count": 58,
             "level": 4,
             "weekday": 5
           },
@@ -2198,7 +2198,7 @@ export const siteData: SiteData = {
           },
           {
             "date": "2026-11-23",
-            "count": 21,
+            "count": 20,
             "level": 2,
             "weekday": 1
           },
@@ -2458,8 +2458,8 @@ export const siteData: SiteData = {
           },
           {
             "date": "2027-01-02",
-            "count": 0,
-            "level": 0,
+            "count": 13,
+            "level": 2,
             "weekday": 6
           }
         ]
@@ -2509,12 +2509,12 @@ export const siteData: SiteData = {
       {
         "month": "2026-10",
         "label": "Oct",
-        "count": 253
+        "count": 252
       },
       {
         "month": "2026-11",
         "label": "Nov",
-        "count": 498
+        "count": 497
       },
       {
         "month": "2026-12",
@@ -2524,7 +2524,7 @@ export const siteData: SiteData = {
       {
         "month": "2027-01",
         "label": "Jan",
-        "count": 2
+        "count": 15
       }
     ]
   },
@@ -2536,16 +2536,16 @@ export const siteData: SiteData = {
       "color": "#3572a5"
     },
     {
-      "name": "TypeScript",
-      "count": 1,
-      "percentage": 6.3,
-      "color": "#3178c6"
-    },
-    {
       "name": "Go",
       "count": 1,
       "percentage": 6.3,
       "color": "#00add8"
+    },
+    {
+      "name": "TypeScript",
+      "count": 1,
+      "percentage": 6.3,
+      "color": "#3178c6"
     },
     {
       "name": "Shell",
@@ -2568,17 +2568,22 @@ export const siteData: SiteData = {
   ],
   "repos": [
     {
-      "name": "ox0pine.cn",
-      "href": "https://github.com/ox0pine/ox0pine.cn",
-      "description": "一个使用 React、Vite 和 Base UI 搭建的个人主页，展示最近文章与工具。「没错，正是这个页面，Github Action每天都会抓取最新的文章和仓库。」",
-      "language": "TypeScript",
-      "languageColor": "#3178c6",
-      "stars": 6,
-      "forks": 0,
-      "updatedAt": "2026-12-17",
-      "pushedAt": "2027-01-01",
-      "homepage": "https://qfpqhyl.top",
-      "topics": []
+      "name": "mojian",
+      "href": "https://github.com/ox0pine/mojian",
+      "description": "A quiet text editor for plain files: native tabs, split panes, terminals, Git and SSH projects. Built with MyGo for macOS, Linux and Windows.",
+      "language": "Go",
+      "languageColor": "#00add8",
+      "stars": 87,
+      "forks": 3,
+      "updatedAt": "2026-12-26",
+      "pushedAt": "2027-01-02",
+      "homepage": "https://mojian.ox0pine.cn",
+      "topics": [
+        "cross-platform",
+        "go",
+        "mygo",
+        "native-ui"
+      ]
     },
     {
       "name": "OSLD-HSISR",
@@ -2589,27 +2594,22 @@ export const siteData: SiteData = {
       "stars": 6,
       "forks": 1,
       "updatedAt": "2026-12-25",
-      "pushedAt": "2026-12-12",
+      "pushedAt": "2027-01-02",
       "homepage": "https://doi.org/10.1109/TGRS.2026.3762546",
       "topics": []
     },
     {
-      "name": "mojian",
-      "href": "https://github.com/ox0pine/mojian",
-      "description": "A quiet text editor for plain files: native tabs, split panes, terminals, Git and SSH projects. Built with MyGo for macOS, Linux and Windows.",
-      "language": "Go",
-      "languageColor": "#00add8",
-      "stars": 87,
-      "forks": 3,
-      "updatedAt": "2026-12-26",
-      "pushedAt": "2026-12-11",
-      "homepage": "https://mojian.ox0pine.cn",
-      "topics": [
-        "cross-platform",
-        "go",
-        "mygo",
-        "native-ui"
-      ]
+      "name": "ox0pine.cn",
+      "href": "https://github.com/ox0pine/ox0pine.cn",
+      "description": "一个使用 React、Vite 和 Base UI 搭建的个人主页，展示最近文章与工具。「没错，正是这个页面，Github Action每天都会抓取最新的文章和仓库。」",
+      "language": "TypeScript",
+      "languageColor": "#3178c6",
+      "stars": 6,
+      "forks": 0,
+      "updatedAt": "2026-12-17",
+      "pushedAt": "2027-01-02",
+      "homepage": "https://qfpqhyl.top",
+      "topics": []
     },
     {
       "name": "RepoPilot",
@@ -2663,6 +2663,46 @@ export const siteData: SiteData = {
   ],
   "commits": [
     {
+      "sha": "8508c7f",
+      "repo": "mojian",
+      "branch": "main",
+      "message": "Release 1.1.0",
+      "date": "2027-01-02",
+      "href": "https://github.com/ox0pine/mojian/commit/8508c7f6a0fa148b225b264a18906a02000b3c47"
+    },
+    {
+      "sha": "ad07e54",
+      "repo": "mojian",
+      "branch": "main",
+      "message": "feat: uniform tabs, live RTT, task runner, terminal-to-editor, preview panes, drafts, Git stash UX, and remote switch fixes",
+      "date": "2027-01-02",
+      "href": "https://github.com/ox0pine/mojian/commit/ad07e54470abf69adb77210fe27d7eaec4d0ccb5"
+    },
+    {
+      "sha": "a4d910c",
+      "repo": "mojian",
+      "branch": "main",
+      "message": "fix: skip POSIX 0600 file mode assertion on Windows",
+      "date": "2027-01-02",
+      "href": "https://github.com/ox0pine/mojian/commit/a4d910c021063003c50f03af9c7cfc7624a9cdff"
+    },
+    {
+      "sha": "38a5159",
+      "repo": "mojian",
+      "branch": "main",
+      "message": "Release 1.0.1",
+      "date": "2027-01-02",
+      "href": "https://github.com/ox0pine/mojian/commit/38a51598c10cc779f15fbaafe4fd05b027833da5"
+    },
+    {
+      "sha": "61271c3",
+      "repo": "OSLD-HSISR",
+      "branch": "main",
+      "message": "docs: update README citation to published TGRS 2027 metadata",
+      "date": "2027-01-02",
+      "href": "https://github.com/ox0pine/OSLD-HSISR/commit/61271c3f45ed1ba9542da52c312a327677fe43f5"
+    },
+    {
       "sha": "b84e905",
       "repo": "OSLD-HSISR",
       "branch": "main",
@@ -2685,46 +2725,6 @@ export const siteData: SiteData = {
       "message": "Initial public release of OSLD-HSISR (IEEE TGRS 2026)",
       "date": "2026-12-11",
       "href": "https://github.com/ox0pine/OSLD-HSISR/commit/09655c260413a6b5ccf99a22ae8e62ca1edc548e"
-    },
-    {
-      "sha": "2a00258",
-      "repo": "mojian",
-      "branch": "main",
-      "message": "Release 0.7.7",
-      "date": "2026-12-11",
-      "href": "https://github.com/ox0pine/mojian/commit/2a0025842e6b36b79e818ff2d9ce9624eabc4765"
-    },
-    {
-      "sha": "62cf74d",
-      "repo": "mojian",
-      "branch": "main",
-      "message": "feat: upgrade MyGo to v0.11.1 and adapt indent detection, mixed EOL, and Markdown front matter",
-      "date": "2026-12-11",
-      "href": "https://github.com/ox0pine/mojian/commit/62cf74dd59aca95009d7e062e49812d7a2780c68"
-    },
-    {
-      "sha": "225977e",
-      "repo": "RepoPilot",
-      "branch": "main",
-      "message": "test(environments): handle process disappearance on Linux CI",
-      "date": "2026-11-26",
-      "href": "https://github.com/ox0pine/RepoPilot/commit/225977e0d3dae7b5d6bfa06f27dfe1e239d5df76"
-    },
-    {
-      "sha": "1a54222",
-      "repo": "RepoPilot",
-      "branch": "main",
-      "message": "docs: record lease recovery and artifact safeguards",
-      "date": "2026-11-26",
-      "href": "https://github.com/ox0pine/RepoPilot/commit/1a54222aed8955d5b494a56b0cd60bcf5fd9f83f"
-    },
-    {
-      "sha": "0b801a3",
-      "repo": "RepoPilot",
-      "branch": "main",
-      "message": "fix(deploy): pass execution check timeouts to services",
-      "date": "2026-11-26",
-      "href": "https://github.com/ox0pine/RepoPilot/commit/0b801a39953679206d067598b965be92cd5e3b65"
     }
   ]
 };
