@@ -1,7 +1,7 @@
 import type { SiteData } from '../src/types/site';
 
 export const siteData: SiteData = {
-  "generatedAt": "2027-01-01T19:19:56.735Z",
+  "generatedAt": "2027-01-02T04:28:35.945Z",
   "github": {
     "login": "ox0pine",
     "name": "秋风飘起黄叶落",
@@ -16,7 +16,7 @@ export const siteData: SiteData = {
   "contributions": {
     "total": 1478,
     "rangeStart": "2025-12-28",
-    "rangeEnd": "2027-01-01",
+    "rangeEnd": "2027-01-02",
     "currentStreak": 4,
     "longestStreak": 46,
     "activeDays": 209,
@@ -2455,6 +2455,12 @@ export const siteData: SiteData = {
             "count": 2,
             "level": 1,
             "weekday": 5
+          },
+          {
+            "date": "2027-01-02",
+            "count": 0,
+            "level": 0,
+            "weekday": 6
           }
         ]
       }
